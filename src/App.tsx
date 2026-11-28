@@ -60,12 +60,13 @@ function turnStatusLabel(status:string){
 }
 export default function App(){
  const [initial]=useState(load),[cfg,setCfg]=useState<Config>(()=>({...defaults,...initial?.cfg})),[session,dispatch]=useReducer(reducer,{game:initial?.game??null,serial:0,events:[]});const g=session.game;
+
+ const [page,setPage]=useState<Page>("home"),[mode,setMode]=useState<Mode>("solo"),[pendingMode,setPendingMode]=useState<Mode>("solo"),[storageError,setStorageError]=useState(false),[selectedPlayer,setSelectedPlayer]=useState(0);
  const rankings=g?.mode==="multi"?g.names.map((name,index)=>{const turns=(g.turnHistory??[]).filter(t=>t.playerIndex===index);return {index,name,turns,totalMs:turns.reduce((sum,t)=>sum+t.durationMs,0),correct:g.stats[index]?.correct??0,skips:g.stats[index]?.skip??0}}).sort((a,b)=>(b.turns.length?1:0)-(a.turns.length?1:0)||a.totalMs-b.totalMs):[];
  const selectedTurns=g?.mode==="multi"?(g.turnHistory??[]).filter(t=>t.playerIndex===selectedPlayer):[];
  const selectedQuestions=selectedTurns.flatMap(t=>t.questions);
  const selectedTotalMs=selectedTurns.reduce((sum,t)=>sum+t.durationMs,0);
  const longestQuestionMs=selectedQuestions.reduce((max,q)=>Math.max(max,q.durationMs),0);
- const [page,setPage]=useState<Page>("home"),[mode,setMode]=useState<Mode>("solo"),[pendingMode,setPendingMode]=useState<Mode>("solo"),[storageError,setStorageError]=useState(false),[selectedPlayer,setSelectedPlayer]=useState(0);
  const [preference,setPreference]=useState(loadDeck),[DeckRenderer,setDeckRenderer]=useState<ComponentType<{level:number;word:string;category:string;preference:DeckPreference}>|null>(null);
  const [Lab,setLab]=useState<ComponentType<{onBack:()=>void;preference:DeckPreference;onApply:(p:DeckPreference)=>boolean}>|null>(null),[labBusy,setLabBusy]=useState(false),[labError,setLabError]=useState(""),[deckLoadFailed,setDeckLoadFailed]=useState(false);
  const [audio,setAudio]=useState(loadAudio),[audioSaveError,setAudioSaveError]=useState(false);
