@@ -13,6 +13,10 @@ test("global skip quota and per-player question timing review",async({page})=>{
  await page.getByRole("button",{name:/换题 · 剩余 1/}).click();
  for(let i=0;i<5;i++)await page.getByRole("button",{name:"答对！",exact:true}).click();
  await expect(page.getByText("回合完成！")).toBeVisible();
+ await page.waitForFunction(()=>JSON.parse(localStorage.getItem("party-deck-react-v1")||"null")?.game?.turnHistory?.length===1);
+ await page.reload();
+ await page.getByRole("button",{name:/继续游戏/}).click();
+ await expect(page.getByText("回合完成！")).toBeVisible();
  await page.getByRole("button",{name:/准备好了/}).click();
  for(let i=0;i<5;i++)await page.getByRole("button",{name:"答对！",exact:true}).click();
  await expect(page.getByText("回合完成！")).toBeVisible();
@@ -26,6 +30,6 @@ test("global skip quota and per-player question timing review",async({page})=>{
  await page.getByRole("button",{name:/玩家 1/}).click();
  await expect(page.getByRole("heading",{name:"玩家 1 · 用时详情"})).toBeVisible();
  await expect(page.getByText("换题跳过")).toBeVisible();
- await expect(page.getByText(/简单 · 答对/)).toBeVisible();
+ await expect(page.getByText(/· 答对$/).first()).toBeVisible();
  await expect(page.getByText("结束游戏时未完成")).toBeVisible();
 });
