@@ -57,6 +57,20 @@ describe("player timing and skip scope",()=>{
   expect(turn.questions.map(q=>q.outcome)).toEqual(["abandoned","turn-abandoned"]);
   expect(turn.questions.map(q=>q.durationMs)).toEqual([1000,2000]);
  });
+ it("excludes explicit pause time from both question and turn durations",()=>{
+  let g=fresh(config,0);
+  g=step(g,"begin",g.shown,1000).state;
+  g=step(g,"pause",g.shown,3000).state;
+  expect(g.pausedAt).toBe(3000);
+  g=step(g,"resume",g.shown,13000).state;
+  expect(g.pausedAt).toBeUndefined();
+  g=step(g,"correct",g.shown,15000).state;
+  const turn=g.turnHistory![0];
+  expect(turn.durationMs).toBe(4000);
+  expect(turn.questions[0].durationMs).toBe(4000);
+  g=step(g,"finish",g.shown,16000).state;
+  expect(g.endedAt! - g.startedAt!).toBe(16000);
+ });
  it("records a partial turn as interrupted when the game ends mid-turn",()=>{
   let g=fresh(config,1000);
   g=step(g,"begin",g.shown,2000).state;
