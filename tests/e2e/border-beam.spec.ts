@@ -5,7 +5,7 @@ async function open(page:Page){
  await page.getByRole("button",{name:/卡牌实验/}).click();
  await page.getByRole("button",{name:/环形流光/}).click();
 }
-test("upstream beam has a soft halo, keeps orbiting, and applies to actual game",async({page},testInfo)=>{
+test("upstream beam has a soft halo and keeps orbiting at every difficulty",async({page},testInfo)=>{
  await page.emulateMedia({reducedMotion:"no-preference"});await open(page);
  for(const [i,name] of ["简单","中等","困难","地狱"].entries()){
   await page.getByRole("button",{name,exact:true}).click();
@@ -50,6 +50,9 @@ test("upstream beam has a soft halo, keeps orbiting, and applies to actual game"
   }
   await page.getByRole("button",{name:/重置卡背/}).click();
  }
+});
+test("beam quality controls, apply and reload work in actual game",async({page})=>{
+ await page.emulateMedia({reducedMotion:"no-preference"});await open(page);
  await page.getByRole("button",{name:"关闭",exact:true}).click();
  await page.getByRole("button",{name:/翻牌揭晓/}).click();
  await expect(page.getByTestId("border-beam")).toHaveCount(0);
@@ -67,7 +70,13 @@ test("upstream beam has a soft halo, keeps orbiting, and applies to actual game"
  await expect(page.getByTestId("vfx-stage")).toHaveAttribute("data-theme","beam");
  await expect(page.getByTestId("word")).toBeVisible();
 });
-test("beam is static with reduced motion or unavailable WebGL",async({page})=>{
+test("beam remains visible and static under reduced motion",async({page})=>{
+ await page.emulateMedia({reducedMotion:"reduce"});await open(page);
+ await page.getByRole("button",{name:/翻牌揭晓/}).click();
+ const canvas=page.getByTestId("border-beam");await expect(canvas).toHaveAttribute("data-state","static");
+ await expect(page.getByTestId("vfx-word")).toBeVisible();
+});
+test("beam falls back when WebGL is unavailable",async({page})=>{
  await page.addInitScript(()=>{
   const original=HTMLCanvasElement.prototype.getContext;
   Object.defineProperty(HTMLCanvasElement.prototype,"getContext",{value:function(this:HTMLCanvasElement,...args:unknown[]){
