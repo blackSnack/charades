@@ -6,3 +6,13 @@
 
 /* Use the same card height as the original deck in real gameplay. */
 .deck-game.question{height:clamp(210px,42dvh,400px);min-height:0}.deck-game .vfx-flipper{height:100%;min-height:0}@media(orientation:landscape) and (min-width:600px){.deck-game.question{height:clamp(220px,64dvh,400px)}}@media(max-height:550px) and (orientation:portrait){.deck-game.question{height:clamp(190px,42dvh,230px)}}
+
+/* BorderBeam: a dark, readable surface and always-available static hairline. */
+.vfx-front.deck-beam{--vfx-bg:#171a20;--vfx-fg:#f6f7fb;--vfx-glow:transparent;--vfx-border:#52666c;--vfx-inset:transparent;border:1px solid var(--vfx-border)!important;box-shadow:none!important}
+.deck-beam.vfx-level-2{--vfx-border:#526782}
+.deck-beam.vfx-level-3{--vfx-border:#78628f}
+.deck-beam.vfx-level-4{--vfx-border:#956648}
+.deck-beam .vfx-tags span{border-color:var(--vfx-border);background:var(--vfx-bg)}
+.beam-canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:19px;pointer-events:none;z-index:1}
+.vfx-back.beam-back{background:#171a20!important;border:1px solid #53606d!important;box-shadow:none!important}
+.beam-back .vfx-back-mark{color:#f6f7fb;background:#202630;border:1px solid #66727f;box-shadow:none;transform:none}
