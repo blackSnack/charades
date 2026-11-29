@@ -4,6 +4,7 @@ import {ArrowLeft,RotateCcw,Sparkles} from "lucide-react";
 import {Button} from "@/components/ui/button";
 import {Card} from "@/components/ui/card";
 import MetalRim from "./MetalRim";
+import BorderBeam from "./BorderBeam";
 import QuestionWord from "@/components/QuestionWord";
 import "./vfx-lab.css";
 import WarmSurface from "./WarmSurface";
@@ -23,10 +24,11 @@ function Preview({level,quality,revealed:requested,visible,renderer,word,categor
  const reduced=useReducedMotion()===true,active=quality!=="off"&&!reduced&&visible;
  return <div className={"vfx-stage "+(game?"deck-game question":"")+(refMaterial?" reference-stage":"")} data-theme={renderer} data-testid="vfx-stage" data-level={level+1} data-revealed={revealed} data-art-pending={!!refMaterial&&artState==="loading"}>
  <motion.div className="vfx-flipper" initial={false} animate={{rotateY:revealed?180:0}} transition={{duration:active?.58:0,ease:[.22,.72,.2,1]}} onAnimationComplete={()=>setFlipDone(revealed)}>
- <Card className={"vfx-face vfx-back "+(renderer!=="original"?"warm-back":"")} aria-hidden={revealed}><div className="vfx-back-mark"><Sparkles size={32}/><strong>Party<br/>Deck</strong><small>你比划我猜</small>{refMaterial&&requested&&!revealed&&<small role="status">正在准备卡牌…</small>}</div></Card>
+ <Card className={"vfx-face vfx-back "+(renderer==="beam"?"beam-back":renderer!=="original"?"warm-back":"")} aria-hidden={revealed}><div className="vfx-back-mark"><Sparkles size={32}/><strong>Party<br/>Deck</strong><small>你比划我猜</small>{refMaterial&&requested&&!revealed&&<small role="status">正在准备卡牌…</small>}</div></Card>
  <Card className={`vfx-face vfx-front vfx-level-${level+1} deck-${renderer} ${refMaterial?"reference-card":""}`} style={refMaterial?{"--vfx-bg":refMaterial.paper,"--vfx-fg":refMaterial.ink,"--ref-label":refMaterial.label} as React.CSSProperties:undefined} aria-hidden={!revealed}>
  {renderer==="warm"&&revealed&&<WarmSurface level={level} active={active&&flipDone} quality={quality}/>}
  {renderer==="metal"&&revealed&&<MetalRim level={level} active={active&&flipDone} quality={quality}/>}
+ {renderer==="beam"&&revealed&&active&&flipDone&&<BorderBeam level={level} quality={quality}/>}
  {isReference(renderer)&&<ReferenceFrame id={renderer} level={level} active={active&&revealed} quality={quality} onState={setArtState}/>}
  <div className="vfx-front-content" data-preview={!game} style={refMaterial&&!revealed?{visibility:"hidden"}:undefined}><div className="vfx-tags"><span>{category||"示例题目"}</span><span>{theme.name}</span></div><div className="question-word-zone"><QuestionWord word={word??(refMaterial?"大熊猫":theme.word)} testId={game?"word":"vfx-word"}/></div>{refMaterial&&artState==="fallback"&&revealed&&<small className="reference-fallback-note" role="status">卡牌资源未加载</small>}</div>
  </Card></motion.div></div>

@@ -6,3 +6,7 @@ References inspected: MengTo liquid-metal-border (SKILL.md blob a8b6c95092172b3f
 - Effects derive geometry from the card, not stage/window. Keep the center transparent; no fire canvas, smoke, ambient background, reflected glow or confetti. Static border is always usable.
 - One active ring, reduced-motion/off/background removes GPU work; after reveal freeze the ring. No permission prompts. Existing game rules and saved games unchanged.
 - Test real canvas edge alpha and zero center alpha, text size, four viewports, offline reopen, and retired theme migration. Screenshot evidence is not a human visual approval. iPhone acceptance remains manual.
+
+## BorderBeam deck
+
+The `beam` theme adapts the rounded-box perimeter math from ismnoiet/border-beam-ios (MIT). A single WebGL 1 draw pass per animation frame, a narrow inner halo, bounded pixel ratio, one 3-second orbit after flip, then freeze. Low quality caps rendering to approximately 30 fps at 1x; high uses up to 60 fps at 1.5x. Off, reduced motion, hidden tab and unavailable WebGL use the static hairline. No new dependency or art downloads. The renderer is part of the existing lazy VFX chunk. Physical iOS Safari performance remains a manual check.
