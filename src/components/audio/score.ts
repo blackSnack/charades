@@ -19,6 +19,8 @@ export const albums:Album[]=[
  {id:"ep11",theme:"occult",title:"烛光与木刻",description:"指弹吉他 · 真实钢琴 · 烛光民谣",tempo:[76,106],key:2,groove:"chamber",lead:"guitar",chord:"rhodes",accent:"marimba",palette:"#C8C5A3",progression:3},
  {id:"ep12",theme:"occult",title:"星光小游戏",description:"柔和钢琴 · 轻爵士 · 星光点缀",tempo:[82,114],key:0,groove:"swing",lead:"rhodes",chord:"guitar",accent:"harp",palette:"#D1C4E4",progression:0},
 ];
+// The visual-only beam deck shares the existing metal EP, without duplicating music.
+export function albumsForTheme(theme:DeckThemeId|"all"){return albums.filter(a=>theme==="all"||a.theme===(theme==="beam"?"metal":theme))}
 export const effects=[["tap","按键"],["select","选择"],["back","返回"],["start","开始"],["correct","答对"],["skip","换题"],["handoff","玩家轮换"],["finish","结算"],["flip1","简单翻牌"],["flip2","中等翻牌"],["flip3","困难翻牌"],["flip4","地狱翻牌"]] as const;
 export type Effect=typeof effects[number][0];
 const sr=32000,tau=2*Math.PI;

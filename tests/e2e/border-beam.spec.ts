@@ -56,7 +56,7 @@ test("beam is static with reduced motion or unavailable WebGL",async({page})=>{
  await expect(page.getByTestId("vfx-word")).toBeVisible();
  await expect(page.getByTestId("border-beam")).toHaveCount(0);
  await page.emulateMedia({reducedMotion:"no-preference"});
- await page.getByRole("button",{name:/重置卡背/}).click();
+ await open(page);
  await page.getByRole("button",{name:/翻牌揭晓/}).click();
  await expect(page.getByTestId("border-beam")).toHaveAttribute("data-state","fallback");
  await expect(page.getByTestId("vfx-word")).toBeVisible();

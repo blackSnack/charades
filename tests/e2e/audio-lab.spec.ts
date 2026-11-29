@@ -3,6 +3,7 @@ test("unified lab offers audio candidates, local review and real playback",async
  await page.goto("./");await page.getByRole("button",{name:"实验室",exact:true}).click();
  await expect(page.getByRole("button",{name:/卡牌实验/})).toBeVisible();
  await page.getByRole("button",{name:/音频实验/}).click();
+ await page.getByLabel("卡组主题").selectOption("beam");await expect(page.getByTestId("audio-ep")).toHaveCount(1);await expect(page.getByTestId("audio-ep")).toContainText("流金律动");
  await page.getByLabel("卡组主题").selectOption("all");await expect(page.getByTestId("audio-ep")).toHaveCount(12);
  await page.getByLabel("卡组主题").selectOption("original");await expect(page.getByTestId("audio-ep")).toHaveCount(3);
  await page.getByRole("button",{name:"午后微风 试听"}).click();

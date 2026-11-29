@@ -3,7 +3,7 @@ import {ArrowLeft,Download,Headphones,Play,Square} from "lucide-react";
 import {Button} from "@/components/ui/button";
 import {Card} from "@/components/ui/card";
 import {deckThemes,loadDeck,type DeckThemeId} from "@/services/deckTheme";
-import {albums,effects,loopSeconds,renderMusic,renderEffect,type Album,type Effect,type Scene} from "./score";
+import {albums,albumsForTheme,effects,loopSeconds,renderMusic,renderEffect,type Album,type Effect,type Scene} from "./score";
 import type {AudioProfile} from "@/services/audioPreference";
 
 type Tab=Scene|"sfx";
@@ -34,7 +34,7 @@ export default function AudioLab({onBack,profile,onApply}:{onBack:()=>void;profi
   }catch{if(generation===token.current){halt();setMessage("音频播放失败，请重新点击试听或检查浏览器声音权限。")}}
  }
  function apply(a:Album){halt();const picks={...review.picks,[a.theme+":"+tab]:a.id};const valid=(s:Tab)=>albums.find(x=>x.id===picks[a.theme+":"+s]&&x.theme===a.theme)?.id??a.id;const next={lounge:valid("lounge"),play:valid("play"),sfx:valid("sfx"),enabled:true,music:profile?.music??.32,effects:profile?.effects??.65};persist({...review,picks});setMessage(onApply(next)?"已应用到游戏，返回首页开始或继续游戏即可体验。":"本次已应用，但无法保存声音设置。")}
- const visible=albums.filter(a=>theme==="all"||a.theme===theme);
+ const visible=albumsForTheme(theme);
  function exportReview(){const b=new Blob([JSON.stringify({version:1,review,albums:albums.map(a=>({id:a.id,title:a.title,theme:a.theme}))},null,2)],{type:"application/json"}),url=URL.createObjectURL(b),a=document.createElement("a");a.href=url;a.download="party-deck-audio-review.json";a.click();window.setTimeout(()=>URL.revokeObjectURL(url),1000)}
  return <section className="group" data-testid="audio-lab">
   <header><Button variant="neutral" size="icon-lg" aria-label="返回实验室" onClick={()=>{halt();onBack()}}><ArrowLeft/></Button><h2>音频实验</h2><Headphones aria-hidden="true"/></header>
@@ -45,7 +45,7 @@ export default function AudioLab({onBack,profile,onApply}:{onBack:()=>void;profi
   <div className="flex items-center gap-2"><label className="flex flex-1 items-center gap-2 text-sm font-bold">音量 <input aria-label="试听音量" className="min-w-0 flex-1 accent-[#6B6256]" type="range" min="0" max="1" step=".05" value={volume} onChange={e=>setVolume(+e.target.value)}/><span>{Math.round(volume*100)}%</span></label><Button variant="neutral" disabled={!active} onClick={halt}><Square size={16}/>停止</Button></div>
   <small role="status" aria-live="polite">{message||(busy?"正在渲染原创音频…":active?"正在试听："+albums.find(a=>active.startsWith(a.id+":"))?.title:"选择一套 EP 开始试听")}</small>
   {visible.map(a=>{const pickKey=a.theme+":"+tab,chosen=review.picks[pickKey]===a.id,noteKey=a.id+":"+tab,playing=active===a.id+":"+tab;return <Card key={a.id} className="p-3 gap-3 bg-secondary-background" data-testid="audio-ep">
-   <div className="flex items-center gap-3"><div aria-hidden="true" className="grid size-12 shrink-0 place-items-center rounded-base border-2 font-black" style={{background:a.palette}}>{a.id.slice(-2)}</div><div className="min-w-0 flex-1"><strong className="block">{a.title}</strong><small>{deckThemes.find(t=>t.id===a.theme)?.name} · {a.description}</small></div></div>
+   <div className="flex items-center gap-3"><div aria-hidden="true" className="grid size-12 shrink-0 place-items-center rounded-base border-2 font-black" style={{background:a.palette}}>{a.id.slice(-2)}</div><div className="min-w-0 flex-1"><strong className="block">{a.title}</strong><small>{theme==="beam"?"环形流光 · 共用暖金 EP":deckThemes.find(t=>t.id===a.theme)?.name} · {a.description}</small></div></div>
    {tab==="sfx"?<div className="grid2">{effects.map(([id,label])=><Button key={id} variant="noShadow" className={"min-h-11 whitespace-normal "+(active===a.id+":"+id?"bg-[#FFDB63]":"bg-secondary-background")} aria-label={a.title+" "+label} onClick={()=>void audition(a,id)}>{active===a.id+":"+id?<Square size={14}/>:<Play size={14}/>} {label}</Button>)}</div>:<><small>{a.tempo[tab==="lounge"?0:1]} BPM · {Math.round(loopSeconds(a,tab))} 秒循环 · 无人声</small><Button className="min-h-12 bg-[#FFDB63]" aria-label={a.title+" "+(playing?"停止":"试听")} onClick={()=>void audition(a)}>{playing?<Square/>:<Play/>}{playing?(busy?"取消渲染":"停止试听"):"试听循环"}</Button></>}
    <Button variant="noShadow" className={"min-h-11 "+(chosen?"bg-[#80D9A8]":"bg-secondary-background")} aria-pressed={chosen} onClick={()=>{const picks={...review.picks};if(chosen)delete picks[pickKey];else picks[pickKey]=a.id;persist({...review,picks})}}>{chosen?"已选为此主题候选":"选为此主题候选"}</Button>
    <Button className="min-h-11 bg-[#80D9A8]" aria-label={a.title+" 应用到游戏"} onClick={()=>apply(a)}>{profile?.enabled&&profile[tab]===a.id?"当前使用 · 重新应用":"应用到游戏"}</Button>
