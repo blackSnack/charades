@@ -28,7 +28,7 @@ function Preview({level,quality,revealed:requested,visible,renderer,word,categor
  <Card className={`vfx-face vfx-front vfx-level-${level+1} deck-${renderer} ${refMaterial?"reference-card":""}`} style={refMaterial?{"--vfx-bg":refMaterial.paper,"--vfx-fg":refMaterial.ink,"--ref-label":refMaterial.label} as React.CSSProperties:undefined} aria-hidden={!revealed}>
  {renderer==="warm"&&revealed&&<WarmSurface level={level} active={active&&flipDone} quality={quality}/>}
  {renderer==="metal"&&revealed&&<MetalRim level={level} active={active&&flipDone} quality={quality}/>}
- {renderer==="beam"&&revealed&&active&&flipDone&&<BorderBeam level={level} quality={quality}/>}
+ {renderer==="beam"&&revealed&&quality!=="off"&&visible&&(flipDone||reduced)&&<BorderBeam level={level} quality={quality} reduced={reduced}/>}
  {isReference(renderer)&&<ReferenceFrame id={renderer} level={level} active={active&&revealed} quality={quality} onState={setArtState}/>}
  <div className="vfx-front-content" data-preview={!game} style={refMaterial&&!revealed?{visibility:"hidden"}:undefined}><div className="vfx-tags"><span>{category||"示例题目"}</span><span>{theme.name}</span></div><div className="question-word-zone"><QuestionWord word={word??(refMaterial?"大熊猫":theme.word)} testId={game?"word":"vfx-word"}/></div>{refMaterial&&artState==="fallback"&&revealed&&<small className="reference-fallback-note" role="status">卡牌资源未加载</small>}</div>
  </Card></motion.div></div>

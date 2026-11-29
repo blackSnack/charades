@@ -28,4 +28,4 @@ Meta Piano and Meta Nylon Guitar, Meta Open Sound, CC0 1.0 Universal. Source: ht
 
 Kenney Casino Audio card slide/place (CC0), https://kenney.nl/assets/casino-audio; edited assets from https://github.com/tegnike/aozora-islands/tree/6dc06266c3263e93d8b8efd3d7e9a31b7db141f8/src/assets/audio, verified Git blob SHA and attribution in `public/audio-samples/v2/SOURCES.md`.
 
-- BorderBeam iOS (MIT), https://github.com/ismnoiet/border-beam-ios/blob/main/Sources/BorderBeam/Shaders/BorderBeam.metal. Rounded-box distance and perimeter parameter adapted to GLSL in `src/components/effects/BorderBeam.tsx`; license in `licenses/border-beam-ios.txt`. Local narrow halo, palette and WebGL lifecycle.
+- BorderBeam iOS (MIT), https://github.com/ismnoiet/border-beam-ios/blob/a817441f885af515fad49398b2a7be1077fb110b/Sources/BorderBeam/Shaders/BorderBeam.metal (blob 9235cc7a4e02c8a2e31068dd27c62a82c1a249ac). Full orbit shader and upstream large defaults/palettes ported to GLSL in `src/components/effects/BorderBeam.tsx`; license in `licenses/border-beam-ios.txt`.
