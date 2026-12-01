@@ -98,10 +98,9 @@ header{display:flex;align-items:center;gap:10px;justify-content:space-between}h1
 .handoff-next button{min-height:62px}
 @media (orientation:landscape) and (min-width:900px),(orientation:landscape) and (min-width:760px) and (max-height:650px){
  .game-stage:has(.multiplayer-actions){flex:0 0 auto}
- .game-stage .actions.multiplayer-actions{display:flex;flex-direction:column;justify-content:initial;gap:12px;min-height:0}
- .game-stage .actions.multiplayer-actions>button{height:auto;min-height:48px;flex:1 1 0px;padding-block:0}
- .game-stage .actions.multiplayer-actions>button:first-child{flex-grow:1.55}
- .game-stage .actions.multiplayer-actions>.abandon-turn-button{height:44px;min-height:44px;flex:0 0 44px}
+ .game-stage .actions.multiplayer-actions{display:grid;grid-template-rows:minmax(48px,1.55fr) minmax(48px,1fr) 44px;align-self:stretch;align-items:stretch;justify-content:stretch;gap:12px;height:100%;min-height:0}
+ .game-stage .actions.multiplayer-actions>button{height:auto;min-height:48px;align-self:stretch;padding-block:0;transition-property:translate,box-shadow,background-color,color}
+ .game-stage .actions.multiplayer-actions>.abandon-turn-button{height:auto;min-height:44px}
  .shell.handoff{width:min(100%,1120px);padding-inline:clamp(24px,3vw,36px);gap:20px}
  .handoff-stage{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:24px;min-height:clamp(360px,68dvh,620px);align-items:stretch;align-content:stretch;flex:0 0 auto}
  .handoff-next{align-content:stretch;grid-template-rows:auto minmax(0,1fr) auto auto;gap:12px;padding:12px 0 0}
@@ -114,8 +113,8 @@ header{display:flex;align-items:center;gap:10px;justify-content:space-between}h1
 @media (orientation:landscape) and (min-width:760px) and (max-height:650px){
  .shell.handoff{width:min(100%,1000px);padding-inline:16px;gap:12px}
  .handoff-stage{gap:18px;min-height:clamp(260px,72dvh,500px)}
- .game-stage .actions.multiplayer-actions{gap:8px}
- .game-stage .actions.multiplayer-actions>.abandon-turn-button{height:40px;min-height:40px;flex-basis:40px}
+ .game-stage .actions.multiplayer-actions{gap:8px;grid-template-rows:minmax(48px,1.55fr) minmax(48px,1fr) 40px}
+ .game-stage .actions.multiplayer-actions>.abandon-turn-button{min-height:40px}
  .turn-summary{gap:8px;padding:12px}
  .turn-summary h1{font-size:24px}
  .turn-result-score{font-size:48px}

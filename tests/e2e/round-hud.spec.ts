@@ -62,8 +62,18 @@ test("HUD remains above card on phone; tablet controls and handoff align",async(
  expect(phone[1].bottom).toBeLessThanOrEqual(phone[2].top);
  await page.screenshot({path:info.outputPath("phone-game.png")});
  await page.setViewportSize({width:1180,height:820});
- const tablet=await page.locator(".actions").evaluate(el=>Array.from(el.children).map(c=>{const r=c.getBoundingClientRect();return {top:r.top,bottom:r.bottom,height:r.height}}));
- expect(tablet[0].height/tablet[1].height).toBeGreaterThan(1.3);
+ await expect(page.locator(".game-stage")).toHaveCSS("display","grid");
+ const controls=page.locator(".multiplayer-actions");
+ await expect(controls).toHaveCSS("display","grid");
+ const measure=()=>controls.evaluate(el=>Array.from(el.children).map(c=>{const r=c.getBoundingClientRect();return {top:r.top,bottom:r.bottom,height:r.height}}));
+ // Resize and media-query changes may be applied on a later rendering frame.
+ // Keep the original geometric requirement and poll the real rendered buttons.
+ try{await expect.poll(async()=>{const b=await measure();return b[0].height/b[1].height}).toBeGreaterThan(1.3)}
+ catch(error){
+  console.log("Tablet layout diagnostic",await controls.evaluate(el=>({viewport:[innerWidth,innerHeight],media:matchMedia("(orientation:landscape) and (min-width:900px)").matches,stage:getComputedStyle(el.parentElement!).gridTemplateRows,tracks:getComputedStyle(el).gridTemplateRows,rect:el.getBoundingClientRect().toJSON(),buttons:Array.from(el.children).map(c=>({tag:c.tagName,rect:c.getBoundingClientRect().toJSON(),height:getComputedStyle(c).height,minHeight:getComputedStyle(c).minHeight}))})));
+  await page.screenshot({path:info.outputPath("tablet-layout-failure.png")});throw error;
+ }
+ const tablet=await measure();
  expect(tablet[1].top-tablet[0].bottom).toBeLessThanOrEqual(20);
  expect(tablet[2].top-tablet[1].bottom).toBeLessThanOrEqual(20);
  await page.screenshot({path:info.outputPath("tablet-game.png")});
@@ -73,7 +83,6 @@ test("HUD remains above card on phone; tablet controls and handoff align",async(
  expect(Math.abs(handoff[0].top-handoff[1].top)).toBeLessThanOrEqual(1);
  await page.screenshot({path:info.outputPath("tablet-handoff.png")});
  await page.setViewportSize({width:390,height:844});
- const narrow=await page.locator(".handoff-stage").evaluate(el=>Array.from(el.children).map(c=>c.getBoundingClientRect().top));
- expect(narrow[1]).toBeGreaterThan(narrow[0]);
+ await expect.poll(()=>page.locator(".handoff-stage").evaluate(el=>{const a=el.children[0].getBoundingClientRect(),b=el.children[1].getBoundingClientRect();return b.top-a.bottom})).toBeGreaterThanOrEqual(0);
  await page.screenshot({path:info.outputPath("phone-handoff.png")});
 });
