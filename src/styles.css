@@ -65,3 +65,59 @@ header{display:flex;align-items:center;gap:10px;justify-content:space-between}h1
 .question-log-row[data-outcome=skipped] .question-log-copy small{color:#8a5b14}
 .question-log-row[data-outcome=abandoned] .question-log-copy small,.question-log-row[data-outcome=turn-abandoned] .question-log-copy small{color:#a12e36}
 @media(max-width:420px){.session-timing,.player-detail-summary{gap:8px;padding:12px}.session-timing strong,.player-detail-summary strong{font-size:13px}.player-ranking-row{grid-template-columns:28px minmax(0,1fr) auto 16px;gap:8px;padding:10px}.rank-position{font-size:17px}}
+
+/* Confirmed round HUD: player identity, elapsed time, and the active question. */
+.turn-player{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:7px;row-gap:0;min-width:0;line-height:1.2}
+.turn-player-name{font-size:clamp(22px,6.7vw,28px);font-weight:900;overflow-wrap:anywhere;min-width:0}
+.turn-player-suffix{font-size:15px;font-weight:500;color:#6B6256;white-space:nowrap}
+.turn-progress-count{flex-shrink:0;white-space:nowrap;align-self:baseline}
+.hud-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.hud-meta small{min-width:0;overflow-wrap:anywhere}
+.round-timer{display:inline-flex;align-items:center;justify-content:flex-end;gap:5px;flex-shrink:0;white-space:nowrap;font-size:clamp(18px,5.5vw,25px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.round-timer svg{flex-shrink:0}
+.progress .segment{position:relative;min-width:0}
+.progress .segment[data-outcome=active]{background:#FFDB63;border-width:2px}
+.progress .segment[data-outcome=active]::after{content:"";position:absolute;inset:0;width:80%;background:linear-gradient(112deg,transparent 25%,#FFFDF0 50%,transparent 75%);transform:translateX(-140%);animation:round-slot-sweep 1.65s ease-in-out infinite;pointer-events:none}
+@keyframes round-slot-sweep{0%,12%{transform:translateX(-140%)}78%,100%{transform:translateX(165%)}}
+@media(prefers-reduced-motion:reduce){.progress .segment[data-outcome=active]::after{display:none;animation:none}}
+.handoff-stage{display:grid;gap:16px;flex:1;align-content:center;min-width:0}
+.turn-summary{display:grid;justify-items:center;align-content:center;gap:12px;min-width:0;text-align:center;padding:20px;overflow-wrap:anywhere}
+.turn-summary h2{font-weight:900}
+.turn-result-score{font-size:clamp(44px,12vw,80px);font-weight:900;line-height:1.05;font-variant-numeric:tabular-nums}
+.turn-summary .progress{width:100%;max-width:520px}
+.turn-summary .progress .segment{height:clamp(18px,3vw,30px)}
+.turn-summary .progress .segment[data-outcome=correct] i{background:#226A49;color:white}
+.turn-summary .progress .segment[data-outcome=pending]{background:#FFFCF5}
+.turn-summary small{color:#254638}
+.turn-times{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:520px;border-top:1px solid #25252640;padding-top:12px}
+.turn-times>div{display:grid;gap:4px;justify-items:center;min-width:0}
+.turn-times small{display:flex;align-items:center;gap:4px}
+.turn-times strong{font-variant-numeric:tabular-nums;font-size:clamp(20px,5vw,36px);line-height:1.1;overflow-wrap:anywhere}
+.ready-next,.handoff-next{width:100%;display:grid;gap:16px;justify-items:center;text-align:center;align-content:center;min-width:0}
+.handoff-next h1{font-size:clamp(36px,8vw,60px);overflow-wrap:anywhere;max-width:100%}
+.handoff-next button{min-height:62px}
+@media (orientation:landscape) and (min-width:900px),(orientation:landscape) and (min-width:760px) and (max-height:650px){
+ .game-stage:has(.multiplayer-actions){flex:0 0 auto}
+ .game-stage .actions.multiplayer-actions{display:grid;grid-template-rows:minmax(48px,1.55fr) minmax(48px,1fr) 44px;align-self:stretch;align-items:stretch;justify-content:stretch;gap:12px;height:100%;min-height:0}
+ .game-stage .actions.multiplayer-actions>button{height:auto;min-height:48px;align-self:stretch;padding-block:0;transition-property:translate,box-shadow,background-color,color}
+ .game-stage .actions.multiplayer-actions>.abandon-turn-button{height:auto;min-height:44px}
+ .shell.handoff{width:min(100%,1120px);padding-inline:clamp(24px,3vw,36px);gap:20px}
+ .handoff-stage{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:24px;min-height:clamp(360px,68dvh,620px);align-items:stretch;align-content:stretch;flex:0 0 auto}
+ .handoff-next{align-content:stretch;grid-template-rows:auto minmax(0,1fr) auto auto;gap:12px;padding:12px 0 0}
+ .handoff-next:has(>div){grid-template-rows:auto auto minmax(0,1fr) auto auto}
+ .handoff-next h1{align-self:center}
+ .handoff-next button{min-height:clamp(64px,14dvh,124px);font-size:18px}
+ .turn-summary{padding:clamp(16px,3vw,32px);gap:clamp(10px,2vh,20px)}
+ .turn-summary .progress .segment{height:clamp(20px,3vw,35px)}
+}
+@media (orientation:landscape) and (min-width:760px) and (max-height:650px){
+ .shell.handoff{width:min(100%,1000px);padding-inline:16px;gap:12px}
+ .handoff-stage{gap:18px;min-height:clamp(260px,72dvh,500px)}
+ .game-stage .actions.multiplayer-actions{gap:8px;grid-template-rows:minmax(48px,1.55fr) minmax(48px,1fr) 40px}
+ .game-stage .actions.multiplayer-actions>.abandon-turn-button{min-height:40px}
+ .turn-summary{gap:8px;padding:12px}
+ .turn-summary h1{font-size:24px}
+ .turn-result-score{font-size:48px}
+ .turn-times{padding-top:8px}
+ .turn-times strong{font-size:24px}
+}

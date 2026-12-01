@@ -11,7 +11,7 @@ test("ten slots, red abandoned question and separate whole-turn abandonment",asy
  await page.getByRole("button",{name:/换题 · 剩余 1/}).click();
  await expect(progress).toHaveText("0 / 10");await expect(question).toBeVisible();await expect(turn).toBeVisible();
  await correct.click();await expect(progress).toHaveText("1 / 10");const old=await page.getByTestId("word").textContent();
- await question.click();await expect(progress).toHaveText("2 / 10");await expect(page.getByTestId("word")).not.toHaveText(old||"");await expect(bar).toHaveAttribute("aria-valuetext","已处理 2 / 10 题，答对 1 题，放弃 1 题");
+ await question.click();await expect(progress).toHaveText("2 / 10");await expect(page.getByTestId("word")).not.toHaveText(old||"");await expect(bar).toHaveAttribute("aria-valuetext","已处理 2 / 10 题，答对 1 题，放弃 1 题，正在答第 3 题");await expect(bar.locator(".segment").nth(2)).toHaveAttribute("data-outcome","active");
  await expect(bar.locator(".segment").nth(0)).toHaveAttribute("data-outcome","correct");await expect(bar.locator(".segment").nth(1)).toHaveAttribute("data-outcome","abandoned");await expect(bar.locator(".segment").nth(1).locator("i")).toHaveCSS("background-color","rgb(201, 47, 69)");
  await page.reload();await page.getByRole("button",{name:/继续游戏/}).click();await expect(progress).toHaveText("2 / 10");await expect(bar.locator(".segment").nth(1)).toHaveAttribute("data-outcome","abandoned");
  for(let i=3;i<=9;i++){await correct.click();await expect(progress).toHaveText(i+" / 10");await expect(bar).toHaveAttribute("aria-valuenow",String(i));await expect(page.getByTestId("word")).toBeVisible();await expect(page.getByText("回合完成！")).toHaveCount(0)}
