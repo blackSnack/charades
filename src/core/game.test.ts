@@ -1,5 +1,5 @@
 import {describe,it,expect} from "vitest";
-import {fresh,step,filter,defaults,levelAt,turnOutcomes,turnProcessed,type Question,type GameConfig} from "./game";
+import {fresh,step,filter,excludeSeen,questionKey,defaults,levelAt,turnOutcomes,turnProcessed,type Question,type GameConfig} from "./game";
 const pool:Question[]=Array.from({length:40},(_,i)=>({id:String(i),word:"题"+i,catId:"a",cat:"测试",level:1+Math.floor(i/10),len:[...("题"+i)].length}));
 const config:GameConfig={mode:"multi",names:["甲","乙"],target:5,limit:1,pool,progressive:true,fixed:0,pace:1,bankVersion:"test"};
 describe("game",()=>{
@@ -59,11 +59,86 @@ describe("ten-question turn and abandonment",()=>{
    g=step(saved,"begin",saved.shown).state;expect(turnProcessed(g)).toBe(0);expect(g.left).toBe(1);
   });
  }
- it("old saves reconstruct green slots and replay clears abandoned state",()=>{
-  let g=step(fresh({...config,limit:0}),"begin",0).state;
-  g=step(g,"correct",g.shown).state;delete g.outcomes;
-  expect(turnOutcomes(g)).toEqual(["correct"]);
-  g=step(g,"abandon-question",g.shown).state;expect(turnOutcomes(g)).toEqual(["correct","abandoned"]);
-  g=step(g,"abandon",g.shown).state;const replay=fresh(g);expect(replay.turnAbandoned).toBe(false);expect(turnProcessed(replay)).toBe(0);expect(replay.stats[0].questionAbandoned).toBeUndefined();
+  it("old saves reconstruct green slots and replay clears abandoned state",()=>{
+   let g=step(fresh({...config,limit:0}),"begin",0).state;
+   g=step(g,"correct",g.shown).state;delete g.outcomes;
+   expect(turnOutcomes(g)).toEqual(["correct"]);
+   g=step(g,"abandon-question",g.shown).state;expect(turnOutcomes(g)).toEqual(["correct","abandoned"]);
+   g=step(g,"abandon",g.shown).state;const replay=fresh(g);expect(replay.turnAbandoned).toBe(false);expect(turnProcessed(replay)).toBe(0);expect(replay.stats[0].questionAbandoned).toBeUndefined();
+  });
+});
+
+describe("local question deduplication",()=>{
+ it("excludes previously seen questions across solo and multiplayer sessions",()=>{
+  const seen=new Set<string>();
+  const soloPool=pool.slice(0,5);
+  let solo=fresh({...config,mode:"solo",names:[],progressive:false,pool:soloPool,filterSeen:true},1000,seen);
+  seen.add(questionKey(solo.current!.word));
+  solo=step(solo,"next",solo.shown,2000,seen).state;
+  seen.add(questionKey(solo.current!.word));
+  expect(seen.size).toBe(2);
+
+  const remaining=excludeSeen(soloPool,seen);
+  expect(remaining.length).toBe(3);
+
+  let multi=fresh({...config,mode:"multi",target:3,limit:0,progressive:false,pool:soloPool,filterSeen:true},3000,seen);
+  multi=step(multi,"begin",multi.shown,3000,seen).state;
+  const drawnInMulti:string[]=[];
+  for(let i=0;i<3;i++){
+   const word=multi.current!.word;
+   expect(seen.has(questionKey(word))).toBe(false);
+   drawnInMulti.push(word);
+   seen.add(questionKey(word));
+   multi=step(multi,"correct",multi.shown,4000+i,seen).state;
+  }
+  expect(new Set(drawnInMulti).size).toBe(3);
+  expect(seen.size).toBe(5);
+ });
+
+ it("falls back cleanly mid-game when unseen questions run out (Strategy A)",()=>{
+  const smallPool=pool.slice(0,4);
+  const seen=new Set<string>(smallPool.slice(0,2).map(q=>questionKey(q.word)));
+  let g=fresh({...config,mode:"solo",names:[],progressive:false,pool:smallPool,filterSeen:true},1000,seen);
+  const drawn:string[]=[];
+  for(let i=0;i<6;i++){
+   const w=g.current!.word;
+   drawn.push(w);
+   seen.add(questionKey(w));
+   g=step(g,"next",g.shown,1000+i,seen).state;
+  }
+  // First 2 draws must be the unseen items; next 2 draws must be the remaining 2 items from smallPool without repeating current session.
+  expect(new Set(drawn.slice(0,2))).toEqual(new Set(smallPool.slice(2,4).map(q=>q.word)));
+  expect(new Set(drawn.slice(0,4))).toEqual(new Set(smallPool.map(q=>q.word)));
+  expect(drawn.length).toBe(6);
+ });
+
+ it("does not filter seen questions when filterSeen is false",()=>{
+  const smallPool=pool.slice(0,2);
+  const seen=new Set<string>(smallPool.map(q=>questionKey(q.word)));
+  let g=fresh({...config,mode:"solo",names:[],progressive:false,pool:smallPool,filterSeen:false},1000,seen);
+  expect(smallPool.some(q=>q.word===g.current!.word)).toBe(true);
+  g=step(g,"next",g.shown,2000,seen).state;
+  expect(smallPool.some(q=>q.word===g.current!.word)).toBe(true);
+ });
+
+ it("replay via fresh(g, now, seen) excludes words seen in the finished game",()=>{
+  const smallPool=pool.slice(0,6);
+  const seen=new Set<string>();
+  let g=fresh({...config,mode:"multi",target:3,limit:0,progressive:false,pool:smallPool,filterSeen:true},1000,seen);
+  g=step(g,"begin",g.shown,1000,seen).state;
+  const firstGameWords=new Set<string>();
+  for(let i=0;i<3;i++){
+   const w=g.current!.word;
+   firstGameWords.add(w);
+   seen.add(questionKey(w));
+   g=step(g,"correct",g.shown,2000+i,seen).state;
+  }
+  let replay=fresh(g,5000,seen);
+  replay=step(replay,"begin",replay.shown,5000,seen).state;
+  for(let i=0;i<3;i++){
+   expect(firstGameWords.has(replay.current!.word)).toBe(false);
+   seen.add(questionKey(replay.current!.word));
+   replay=step(replay,"correct",replay.shown,6000+i,seen).state;
+  }
  });
 });

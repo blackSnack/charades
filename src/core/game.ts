@@ -2,24 +2,52 @@ export type Question={id:string;word:string;catId:string;cat:string;level:number
 export type Category={id:string;name:string;file:string;count:number};
 export type Bank={version:string;categories:Category[];items:Question[]};
 export type SkipScope="turn"|"player";
-export type Config={count:number;names:string[];target:number;limit:number;skipScope:SkipScope;selected:string[]|null;lenType:"any"|"exact"|"max";len:number;diff:string;pace:number};
-export type GameConfig={mode:"solo"|"multi";names:string[];target:number;limit:number;skipScope?:SkipScope;pool:Question[];progressive:boolean;fixed:number;pace:number;bankVersion:string};
+export type Config={count:number;names:string[];target:number;limit:number;skipScope:SkipScope;selected:string[]|null;lenType:"any"|"exact"|"max";len:number;diff:string;pace:number;filterSeen:boolean};
+export type GameConfig={mode:"solo"|"multi";names:string[];target:number;limit:number;skipScope?:SkipScope;pool:Question[];progressive:boolean;fixed:number;pace:number;bankVersion:string;filterSeen?:boolean};
 export type QuestionOutcome="correct"|"abandoned";
 export type QuestionRecordOutcome="correct"|"skipped"|"abandoned"|"turn-abandoned"|"interrupted";
 export type TurnStatus="completed"|"abandoned"|"interrupted";
 export type QuestionRecord={questionId:string;word:string;category:string;level:number;startedAt:number;endedAt:number;durationMs:number;outcome:QuestionRecordOutcome};
 export type TurnRecord={playerIndex:number;playerName:string;round:number;startedAt:number;endedAt:number;durationMs:number;status:TurnStatus;questions:QuestionRecord[]};
 export type ActiveTurn={playerIndex:number;playerName:string;round:number;startedAt:number;questions:QuestionRecord[];pausedDurationMs?:number};
-export type Game=GameConfig&{skipScope:SkipScope;player:number;round:number;done:number;turnSkips:number;left:number;phase:"play"|"ready"|"handoff"|"result";decks:Record<number,Question[]>;cycles:Record<number,number>;shown:number;last:string;current:Question|null;turnAbandoned?:boolean;outcomes?:QuestionOutcome[];startedAt?:number;endedAt?:number;questionStartedAt?:number;questionPausedMs?:number;pausedAt?:number;currentTurn?:ActiveTurn|null;turnHistory?:TurnRecord[];stats:{correct:number;skip:number;turns:number;abandoned?:number;questionAbandoned?:number}[]};
+export type Game=GameConfig&{skipScope:SkipScope;filterSeen:boolean;player:number;round:number;done:number;turnSkips:number;left:number;phase:"play"|"ready"|"handoff"|"result";decks:Record<number,Question[]>;cycles:Record<number,number>;sessionSeen?:string[];shown:number;last:string;current:Question|null;turnAbandoned?:boolean;outcomes?:QuestionOutcome[];startedAt?:number;endedAt?:number;questionStartedAt?:number;questionPausedMs?:number;pausedAt?:number;currentTurn?:ActiveTurn|null;turnHistory?:TurnRecord[];stats:{correct:number;skip:number;turns:number;abandoned?:number;questionAbandoned?:number}[]};
 export type Action="begin"|"finish"|"next"|"skip"|"correct"|"abandon"|"abandon-question"|"pause"|"resume";
 export const levels=["混合","简单","中等","困难","地狱"];
-export const defaults:Config={count:3,names:Array(8).fill(""),target:10,limit:3,skipScope:"turn",selected:null,lenType:"any",len:3,diff:"0",pace:2};
-export const filter=(items:Question[],c:Config)=>[...new Map(items.filter(x=>(c.selected===null||c.selected.includes(x.catId))&&(c.lenType==="any"||(c.lenType==="exact"?x.len===c.len:x.len<=c.len))&&(c.diff==="p"||c.diff==="0"||x.level===+c.diff)).map(x=>[x.word.normalize("NFKC"),x])).values()];
+export const questionKey=(word:string)=>word.normalize("NFKC");
+export const defaults:Config={count:3,names:Array(8).fill(""),target:10,limit:3,skipScope:"turn",selected:null,lenType:"any",len:3,diff:"0",pace:2,filterSeen:true};
+export const filter=(items:Question[],c:Config)=>[...new Map(items.filter(x=>(c.selected===null||c.selected.includes(x.catId))&&(c.lenType==="any"||(c.lenType==="exact"?x.len===c.len:x.len<=c.len))&&(c.diff==="p"||c.diff==="0"||x.level===+c.diff)).map(x=>[questionKey(x.word),x])).values()];
+export const excludeSeen=(items:Question[],seen?:ReadonlySet<string>)=>seen&&seen.size?items.filter(x=>!seen.has(questionKey(x.word))):items;
 export const counts=(p:Question[])=>[1,2,3,4].map(l=>p.filter(x=>x.level===l).length);
 export const eligible=(p:Question[],c:Config)=>p.length>0&&(c.diff!=="p"||counts(p).every(n=>n>0));
 export const levelAt=(s:Game,r=s.round)=>s.progressive?Math.min(4,1+Math.floor((r-1)/s.pace)):s.fixed;
 function shuffle(a:Question[]){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function draw(s:Game,now:number){const l=levelAt(s);let q=s.decks[l]||[];if(!q.length){q=shuffle(s.pool.filter(x=>!l||x.level===l));if(q.length>1&&q[0].word===s.last)[q[0],q[1]]=[q[1],q[0]];s.cycles[l]=(s.cycles[l]||0)+1}if(!q.length)throw Error("empty deck");s.current=q.shift()!;s.last=s.current.word;s.decks[l]=q;s.shown++;s.questionStartedAt=now;s.questionPausedMs=0;return s}
+function draw(s:Game,now:number,seen?:ReadonlySet<string>){
+ const l=levelAt(s);
+ let q=s.decks[l]||[];
+ if(!q.length){
+  const levelPool=s.pool.filter(x=>!l||x.level===l);
+  if(!levelPool.length)throw Error("empty deck");
+  const sessionSet=new Set(s.sessionSeen??[]);
+  let candidates=levelPool;
+  if(s.filterSeen&&seen&&seen.size){
+   const unseen=levelPool.filter(x=>!seen.has(questionKey(x.word))&&!sessionSet.has(questionKey(x.word)));
+   if(unseen.length>0)candidates=unseen;
+   else{
+    const notThisSession=levelPool.filter(x=>!sessionSet.has(questionKey(x.word)));
+    candidates=notThisSession.length>0?notThisSession:levelPool;
+   }
+  }
+  q=shuffle(candidates);
+  if(q.length>1&&q[0].word===s.last)[q[0],q[1]]=[q[1],q[0]];
+  s.cycles[l]=(s.cycles[l]||0)+1;
+ }
+ s.current=q.shift()!;
+ s.last=s.current.word;
+ const key=questionKey(s.current.word);
+ if(!s.sessionSeen)s.sessionSeen=[key];
+ else if(!s.sessionSeen.includes(key))s.sessionSeen.push(key);
+ s.decks[l]=q;s.shown++;s.questionStartedAt=now;s.questionPausedMs=0;return s;
+}
 export const turnOutcomes=(g:Game):QuestionOutcome[]=>g.outcomes??Array.from({length:g.done},()=>"correct");
 export const turnProcessed=(g:Game)=>g.outcomes?.length??g.done;
 function recordQuestion(s:Game,outcome:QuestionRecordOutcome,now:number){
@@ -39,11 +67,11 @@ function resumeTiming(s:Game,now:number){
  if(typeof s.questionStartedAt==="number")s.questionPausedMs=(s.questionPausedMs??0)+pausedMs;
  s.pausedAt=undefined;
 }
-export function fresh(c:GameConfig,now=Date.now()):Game{
- const s:Game={...c,skipScope:c.skipScope??"turn",player:0,round:1,done:0,outcomes:[],turnAbandoned:false,turnSkips:0,left:c.limit,phase:c.mode==="solo"?"play":"ready",decks:{},cycles:{},shown:0,last:"",current:null,startedAt:now,endedAt:undefined,questionStartedAt:undefined,questionPausedMs:0,pausedAt:undefined,currentTurn:null,turnHistory:[],stats:c.names.map(()=>({correct:0,skip:0,turns:0}))};
- return c.mode==="solo"?draw(s,now):s;
+export function fresh(c:GameConfig,now=Date.now(),seen?:ReadonlySet<string>):Game{
+ const s:Game={...c,skipScope:c.skipScope??"turn",filterSeen:c.filterSeen??false,player:0,round:1,done:0,outcomes:[],turnAbandoned:false,turnSkips:0,left:c.limit,phase:c.mode==="solo"?"play":"ready",decks:{},cycles:{},sessionSeen:[],shown:0,last:"",current:null,startedAt:now,endedAt:undefined,questionStartedAt:undefined,questionPausedMs:0,pausedAt:undefined,currentTurn:null,turnHistory:[],stats:c.names.map(()=>({correct:0,skip:0,turns:0}))};
+ return c.mode==="solo"?draw(s,now,seen):s;
 }
-export function step(old:Game,action:Action,instance:number,now=Date.now()){
+export function step(old:Game,action:Action,instance:number,now=Date.now(),seen?:ReadonlySet<string>){
  const s=structuredClone(old);const events:string[]=[];
  if(action==="begin"&&(s.phase==="ready"||s.phase==="handoff")){
   if(s.phase==="handoff"){
@@ -55,7 +83,7 @@ export function step(old:Game,action:Action,instance:number,now=Date.now()){
   }
   s.phase="play";
   s.currentTurn={playerIndex:s.player,playerName:s.names[s.player],round:s.round,startedAt:now,questions:[]};
-  draw(s,now);events.push("QUESTION_CHANGED");return {state:s,events};
+  draw(s,now,seen);events.push("QUESTION_CHANGED");return {state:s,events};
  }
  if(action==="pause"&&s.phase==="play"&&s.pausedAt===undefined){s.pausedAt=now;return {state:s,events:[]}}
  if(action==="resume"&&s.phase==="play"&&typeof s.pausedAt==="number"){resumeTiming(s,now);return {state:s,events:[]}}
@@ -65,9 +93,9 @@ export function step(old:Game,action:Action,instance:number,now=Date.now()){
   s.phase="result";s.current=null;s.endedAt=now;s.questionStartedAt=undefined;return {state:s,events:["GAME_ENDED"]};
  }
  if(s.phase!=="play"||instance!==s.shown)return {state:old,events};
- if(action==="next"&&s.mode==="solo"){draw(s,now);events.push("QUESTION_CHANGED")}
+ if(action==="next"&&s.mode==="solo"){draw(s,now,seen);events.push("QUESTION_CHANGED")}
  else if(action==="skip"&&s.mode==="multi"&&s.left!==0){
-  recordQuestion(s,"skipped",now);if(s.left>0)s.left--;s.stats[s.player].skip++;s.turnSkips++;draw(s,now);events.push("QUESTION_SKIPPED","QUESTION_CHANGED");
+  recordQuestion(s,"skipped",now);if(s.left>0)s.left--;s.stats[s.player].skip++;s.turnSkips++;draw(s,now,seen);events.push("QUESTION_SKIPPED","QUESTION_CHANGED");
  }
  else if(action==="abandon"&&s.mode==="multi"){
   recordQuestion(s,"turn-abandoned",now);endTurn(s,events,true,now);
@@ -79,7 +107,7 @@ export function step(old:Game,action:Action,instance:number,now=Date.now()){
   else{const stats=s.stats[s.player];stats.questionAbandoned=(stats.questionAbandoned??0)+1;outcomes.push("abandoned");events.push("QUESTION_ABANDONED")}
   s.outcomes=outcomes;
   if(turnProcessed(s)===s.target)endTurn(s,events,false,now);
-  else{draw(s,now);events.push("QUESTION_CHANGED")}
+  else{draw(s,now,seen);events.push("QUESTION_CHANGED")}
  }else return {state:old,events};
  return {state:s,events};
 }
