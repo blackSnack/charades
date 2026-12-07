@@ -1590,5 +1590,413 @@
     "cat": "职业身份",
     "level": 4,
     "len": 3
+  },
+  {
+    "id": "occupations-9442143025340a20",
+    "word": "环卫工",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "occupations-4da80cc44da43d57",
+    "word": "保安大叔",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "occupations-e47883fa23c51eaa",
+    "word": "门卫",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "occupations-3787dd8f4eeef164",
+    "word": "公交车长",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "occupations-ed773011fa966345",
+    "word": "出租司机",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "occupations-744a985b8bb5f9a8",
+    "word": "外卖骑手",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "occupations-b50ff6111ee120d6",
+    "word": "快递小哥",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "occupations-52428f77de9ae253",
+    "word": "花店老板",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-b336d67f650ec0d8",
+    "word": "甜品烘焙师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "occupations-385a7093f6792c79",
+    "word": "奶茶调茶师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "occupations-a13e6a95ec332432",
+    "word": "咖啡拉花师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "occupations-ddbb74f5205baaaf",
+    "word": "健身私教",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-9b59f28df0268929",
+    "word": "驾校教练",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-5c0eb13292b9d1f5",
+    "word": "瑜伽老师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-5219209a0768156c",
+    "word": "钢琴老师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-ce5bffe53b5e5f7b",
+    "word": "舞蹈老师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-c82f64f5112612df",
+    "word": "美术老师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "occupations-110cb5fdb574c771",
+    "word": "剪辑师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "occupations-162e80cee8d8b1d2",
+    "word": "婚礼策划师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "occupations-c2156c74d0b0b877",
+    "word": "美甲师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "occupations-a498fe52fcb99e97",
+    "word": "古籍修复师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-1ed7466fdc4efe63",
+    "word": "侍酒师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "occupations-ece9c330bbbde7e7",
+    "word": "插花师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "occupations-76c4039061e5ca67",
+    "word": "园艺设计师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-5906af430e6b108b",
+    "word": "室内设计师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-7749a8141d4f9456",
+    "word": "场记",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "occupations-a2fe896d09747659",
+    "word": "道具师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "occupations-9f790a1a04bd1811",
+    "word": "特效化妆师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-ab72859c866177d1",
+    "word": "威亚特技师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-12084b98f0f4efd8",
+    "word": "潜水教练",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "occupations-79ad41ee30fe44dd",
+    "word": "攀岩向导",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "occupations-7367cbb6d62f90df",
+    "word": "滑雪指导员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-5e30d941ff7254d1",
+    "word": "民俗手艺人",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-bc93419fa924f40e",
+    "word": "糖画手艺人",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "occupations-9cb9c0c222efa046",
+    "word": "法医鉴证",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "occupations-6a09203f9e980f47",
+    "word": "痕迹检验员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-5b675cd703078def",
+    "word": "测谎专家",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "occupations-cde4c0f0de64182d",
+    "word": "拆弹专家",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "occupations-7a96bf724e6bca78",
+    "word": "海洋测绘员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-eb787ffc170bb982",
+    "word": "气象预报员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-f85416d74bc29bd9",
+    "word": "地震监测员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-369e8254d7ae2e48",
+    "word": "核电站操作员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "occupations-060d5a7943e39262",
+    "word": "塔台管制员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-dfd0357d7a21b1a0",
+    "word": "空中乘务长",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-a43a47b01ac41536",
+    "word": "引航员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "occupations-ce45726f4c63f1a5",
+    "word": "深海焊接工",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-a146e57130622272",
+    "word": "高压电线工",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-7d79d5eec1abdddf",
+    "word": "高空蜘蛛人",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-8abfc628a3e6b783",
+    "word": "风电运维员",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "occupations-875cd22c2e9e36e0",
+    "word": "品酒大师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "occupations-e826d94800fd7432",
+    "word": "闻香师",
+    "catId": "occupations",
+    "cat": "职业身份",
+    "level": 4,
+    "len": 3
   }
 ]

@@ -1,6 +1,6 @@
 import {test,expect} from "@playwright/test";
 test("multiplayer, IME, filters, turn, restore and result",async({page})=>{
-await page.goto("./");await expect(page.getByText("3290 道题")).toBeVisible();
+await page.goto("./");await expect(page.getByText("6000 道题")).toBeVisible();
 await page.getByRole("button",{name:/多人模式/}).click();
 await page.getByRole("button",{name:"8",exact:true}).click();
 await expect(page.getByRole("textbox")).toHaveCount(8);

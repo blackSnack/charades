@@ -1,7 +1,7 @@
 import {test,expect} from "@playwright/test";
 test("global skip quota and per-player question timing review",async({page})=>{
  await page.goto("./");
- await expect(page.getByText("3290 道题")).toBeVisible();
+ await expect(page.getByText("6000 道题")).toBeVisible();
  await page.getByRole("button",{name:/多人模式/}).click();
  await page.getByRole("button",{name:"2",exact:true}).click();
  await page.getByRole("button",{name:"5题",exact:true}).click();

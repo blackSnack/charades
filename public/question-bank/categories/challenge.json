@@ -1470,5 +1470,533 @@
     "cat": "高难挑战",
     "level": 4,
     "len": 4
+  },
+  {
+    "id": "challenge-df9994c522ef0b23",
+    "word": "心虚",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-349c2dab3737ce7a",
+    "word": "迷茫",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-76316ce54a00afb1",
+    "word": "忐忑",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-5a2e1b649bcaad1e",
+    "word": "傲慢",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-1f92acd1e6dd94d6",
+    "word": "左右为难",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-607fc5ca0b5911b9",
+    "word": "进退两难",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-9b87a0b3bc1a2f1e",
+    "word": "哑口无言",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-770661a9821b83be",
+    "word": "似懂非懂",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-f1ddd962dfa67966",
+    "word": "口是心非",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-b01bcde7ed9bf715",
+    "word": "喜怒无常",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-184fa7997804bc99",
+    "word": "患得患失",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-e1d1c95932b38bc9",
+    "word": "左右逢源",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-c86a14b56f53da92",
+    "word": "讳莫如深",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "challenge-e58f4a044d79efb5",
+    "word": "不置可否",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "challenge-fdc35b05a93bc855",
+    "word": "耐人寻味",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "challenge-aa245022071b44a7",
+    "word": "拘谨",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-1bf0c589680de7cc",
+    "word": "懊恼",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-57e11b27df1fc528",
+    "word": "憋屈",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-bb3cdb68e38812b7",
+    "word": "茫然",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-a754ca9f9b4c7ac6",
+    "word": "惶恐",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-959d5a5c9d794551",
+    "word": "嚣张",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-d18d736bc2a1b94f",
+    "word": "轻蔑",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-e79ad7e5ced0f9a7",
+    "word": "怜悯",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-ef0568f62b4acfaf",
+    "word": "钦佩",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-610ea34c8cab072c",
+    "word": "敬畏",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-77a2c53824640b44",
+    "word": "愧疚",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-c3986e16dec139a1",
+    "word": "悔恨",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-df6b7c6f32824b1a",
+    "word": "豁达",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-2c3ced30322da1ea",
+    "word": "淡定",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-ca09e98976685653",
+    "word": "慵懒",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-0c133a8b124b0d9e",
+    "word": "倔强",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-753578373135059f",
+    "word": "执拗",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-f6fc4d1cb44ccc52",
+    "word": "狡黠",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "challenge-3ee73db248176cce",
+    "word": "魂不守舍",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-7a9dba0d53bd3cf8",
+    "word": "毛骨悚然",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-78c2be53cee61848",
+    "word": "战战兢兢",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-7d523f38660d974b",
+    "word": "手足无措",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-62816ac00ace591d",
+    "word": "瞠目结舌",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-1b145dd4000cdb0c",
+    "word": "追悔莫及",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-dc97687f153ab247",
+    "word": "胆战心惊",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-082c17e09f3343ed",
+    "word": "大惊失色",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "challenge-3743fcf1a699f0ed",
+    "word": "欣喜若狂",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-0ae80990b611a673",
+    "word": "黯然神伤",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-d8db9fe5c3c7a6a4",
+    "word": "悲喜交加",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-3de11e449c6d21f5",
+    "word": "百感交集",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-4e3e7064083c6970",
+    "word": "五味杂陈",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "challenge-a525c6a85f0d640d",
+    "word": "喜怒不形于色",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "challenge-0a051405895c2493",
+    "word": "泰山崩于前不惊",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "challenge-cbf447c8069e100b",
+    "word": "表面风平浪静",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "challenge-6fe080cb9ce9829f",
+    "word": "内心惊涛骇浪",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "challenge-4a748204ff1fd90c",
+    "word": "微笑着慢慢黑化",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "challenge-f41acab40125f000",
+    "word": "眼神从清澈变沧桑",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-c01f75019c920b57",
+    "word": "理智与情感拉扯",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "challenge-ef38b5ed2abc5d36",
+    "word": "表面附和内心翻白眼",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "challenge-7372650fc5a84cca",
+    "word": "装作听懂其实懵圈",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-c05bd414bde03695",
+    "word": "嘴上说不要身体诚实",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "challenge-380ae637e2891d14",
+    "word": "假装淡定手心冒汗",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-f869bc81306979a5",
+    "word": "强行冷静声音发抖",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-5466d62c53ca93a2",
+    "word": "一边微笑一边握拳",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-3072165250e4db26",
+    "word": "眼泪在眼眶打转憋住",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "challenge-af1c20146a9b6eee",
+    "word": "既想笑又不敢笑出声",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "challenge-ddaca495f2d8571d",
+    "word": "明明受伤还要装没事",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "challenge-fb2e77fbbf55964d",
+    "word": "突然失去所有表情",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-0d546f3cf7fb1ca2",
+    "word": "陷入深深的自我怀疑",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "challenge-86ba1076fd7ad8cb",
+    "word": "大彻大悟看破红尘",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "challenge-30fdb089fe4c2841",
+    "word": "灵魂出窍放空发呆",
+    "catId": "challenge",
+    "cat": "高难挑战",
+    "level": 4,
+    "len": 8
   }
 ]

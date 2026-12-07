@@ -1,6 +1,6 @@
 import {test,expect,type Page} from "@playwright/test";
 async function open(page:Page){
- await page.goto("./");await expect(page.getByText("3290 道题")).toBeVisible();
+ await page.goto("./");await expect(page.getByText("6000 道题")).toBeVisible();
  await page.getByRole("button",{name:"实验室",exact:true}).click();
  await page.getByRole("button",{name:/卡牌实验/}).click();
  await page.getByRole("button",{name:/环形流光/}).click();

@@ -1542,5 +1542,461 @@
     "cat": "成语俗语",
     "level": 4,
     "len": 4
+  },
+  {
+    "id": "idioms-c289846e70854b67",
+    "word": "一举两得",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-9ce7fd08ece2d182",
+    "word": "七上八下",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-f6826738acda7787",
+    "word": "兴高采烈",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-2241dff9bc828749",
+    "word": "欢天喜地",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-820a302102466aab",
+    "word": "张灯结彩",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-9cea40136fccbe3f",
+    "word": "喜气洋洋",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-7ead004aa51db196",
+    "word": "大惊小怪",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-47763f402395d5c9",
+    "word": "皆大欢喜",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "idioms-29c7bd4df3dd1e55",
+    "word": "龙飞凤舞",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-cd5661fb11b3f9fe",
+    "word": "马不停蹄",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-7ad761f7ae0e4a54",
+    "word": "胆小如鼠",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-7191829dd98ee57c",
+    "word": "牛气冲天",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-4112c2714b11593a",
+    "word": "千钧一发",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-e1833f27e7dce6b4",
+    "word": "风风火火",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-c336c67278b3f853",
+    "word": "风驰电掣",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-dee66bb09fe4a11d",
+    "word": "快马加鞭",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-35fa2cf04a16d238",
+    "word": "稳操胜券",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-7cbb1440e080d3a9",
+    "word": "旗开得胜",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-d3bd14435572734d",
+    "word": "水落石出",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "idioms-d40ce62408c41b70",
+    "word": "百发百中",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-7950de01c238c245",
+    "word": "百步穿杨",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-56793b00288cb86e",
+    "word": "百依百顺",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-e000224f56d8920b",
+    "word": "百折不挠",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-48778bad9533aef6",
+    "word": "千方百计",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-202d47ac8854ac27",
+    "word": "千变万化",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-804196124b0b40a4",
+    "word": "千辛万苦",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-6a4e6d6cce339541",
+    "word": "万众一心",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-3f09735635cd725d",
+    "word": "万无一失",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-4ba7f043a2068f63",
+    "word": "十全十美",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-7bc6b161927f0369",
+    "word": "五颜六色",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-76cf0f373c003b9b",
+    "word": "五花八门",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-cd85fe6dca5afd7d",
+    "word": "四通八达",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-633aea79be36ae20",
+    "word": "四平八稳",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-a748d35733804a88",
+    "word": "八面玲珑",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-981ab27b5b1fe217",
+    "word": "九死一生",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "idioms-0b72ca5bde11a7bc",
+    "word": "南辕北辙",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-8cb6de9f38212e61",
+    "word": "望梅止渴",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-fcfb0f16c7fd51fe",
+    "word": "投鞭断流",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-a4089c3a0f50971e",
+    "word": "洛阳纸贵",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-f2a651ec78eb7021",
+    "word": "程门立雪",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-fc39bf546a62a38d",
+    "word": "高山流水",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-c502d1d8b0a51b44",
+    "word": "曲高和寡",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-a0d4cd473e4e8338",
+    "word": "老骥伏枥",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-71588a8c080d2d3d",
+    "word": "筚路蓝缕",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-73ac2865dc87b5d8",
+    "word": "焚膏继晷",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-94b21774c997ddbd",
+    "word": "韦编三绝",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-29d2041f6fcae5c7",
+    "word": "悬壶济世",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-4a9617eb6f5abbff",
+    "word": "杏林春暖",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-ab1aa25d6c3cb523",
+    "word": "孺子可教",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-46365d6f934f46bd",
+    "word": "鞠躬尽瘁",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-6cdeac5ad3d5152c",
+    "word": "死而后已",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-13d0b3991820cb2b",
+    "word": "夙兴夜寐",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-f24b03a5707aa5c8",
+    "word": "宵衣旰食",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-89b1c1e62141f5a2",
+    "word": "栉风沐雨",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-2c1f51a9f7361baf",
+    "word": "披星戴月",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-562a790f9684fbbf",
+    "word": "卧冰求鲤",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "idioms-b1dc9da431da9074",
+    "word": "曾子杀彘",
+    "catId": "idioms",
+    "cat": "成语俗语",
+    "level": 4,
+    "len": 4
   }
 ]

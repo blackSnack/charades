@@ -32,7 +32,7 @@ test("installed app detects a new release, defers and restarts without losing ga
  try{
   const url="http://127.0.0.1:"+(server.address() as AddressInfo).port+"/charades/";
   await page.goto(url);await expect(page.getByTestId("app-version")).toHaveText("v"+oldVersion);
-  await expect(page.getByText("3290 道题")).toBeVisible();
+  await expect(page.getByText("6000 道题")).toBeVisible();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByRole("button",{name:/Solo 模式/}).click();
   await page.getByRole("button",{name:/开始游戏/}).click();

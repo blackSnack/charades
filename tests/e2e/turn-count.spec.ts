@@ -1,6 +1,6 @@
 import {test,expect} from "@playwright/test";
 test("ten slots, red abandoned question and separate whole-turn abandonment",async({page})=>{
- await page.goto("./");await expect(page.getByText("3290 道题")).toBeVisible();await page.getByRole("button",{name:/多人模式/}).click();
+ await page.goto("./");await expect(page.getByText("6000 道题")).toBeVisible();await page.getByRole("button",{name:/多人模式/}).click();
  await page.getByRole("button",{name:"2",exact:true}).click();
  await page.getByRole("button",{name:"10题",exact:true}).click();await page.getByRole("button",{name:"1次",exact:true}).click();
  await expect(page.getByText("2 人 · 每轮共 20 题")).toBeVisible();

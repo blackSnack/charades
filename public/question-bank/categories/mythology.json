@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "mythology-8d25d69e529e4d3b",
+    "word": "嫦娥奔月",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-f32541730cd249e0",
+    "word": "后羿射日",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-b483ab4714b4598d",
+    "word": "盘古开天",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-c23cd9d7014eba2f",
+    "word": "女娲补天",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-9f891ac89a0a3ad3",
+    "word": "女娲造人",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-eaf0c3d04a4f0ad8",
+    "word": "夸父逐日",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-36f25d33a228d7d3",
+    "word": "大禹治水",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-f85aa44114e11617",
+    "word": "神农尝草",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-140a55696103c7a5",
+    "word": "仓颉造字",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-a795cf80b06a6281",
+    "word": "沉香救母",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-856c7e032c50365c",
+    "word": "白蛇传",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-7f51944ee5a25f79",
+    "word": "梁祝化蝶",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-f0e6189ffc6a9376",
+    "word": "牛郎织女",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-2ac8d3d17a88d44c",
+    "word": "孟姜女哭",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-e9b7e4616238dfda",
+    "word": "田螺姑娘",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-ea3f4aba6f71d1d5",
+    "word": "神笔马良",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-b2a4e476bb0cf3df",
+    "word": "三只小猪",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-e32524236fc6fbc2",
+    "word": "丑小鸭",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-e7eb8f16ecec0c66",
+    "word": "卖火柴小女孩",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "mythology-f02a873d82d61ea6",
+    "word": "皇帝的新装",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "mythology-6926e7b46223a61f",
+    "word": "拇指姑娘",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-85c6cf04eedf6aa7",
+    "word": "青蛙王子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-2949e29ca5ddc3c0",
+    "word": "睡美人",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-7907669ce894d9fb",
+    "word": "海的女儿",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-096beaa9532ab201",
+    "word": "阿拉丁神灯",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "mythology-47c1e53c427aafb4",
+    "word": "阿里巴巴",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-a9ff5d5fb96db168",
+    "word": "杰克与魔豆",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "mythology-adfaf55966e6ca07",
+    "word": "狼来了",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-b58d42341e16fd62",
+    "word": "龟兔赛跑",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-155401f2aa22ff97",
+    "word": "坐井观天",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-04173124872d6888",
+    "word": "东郭先生",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-df3afc857f417bd5",
+    "word": "农夫与蛇",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-f1287cab1b16ec60",
+    "word": "乌鸦喝水",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-942bbd79156cd623",
+    "word": "司马光砸缸",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "mythology-c0967bd2331e5682",
+    "word": "曹冲称象",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-5d585cbd00331b38",
+    "word": "孔融让梨",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-61767114b0051032",
+    "word": "铁杵磨针",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-eacfeb41e950ea6d",
+    "word": "匹诺曹",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-99b1ec0d3aa2e4a9",
+    "word": "七个小矮人",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "mythology-cdf361e3f74b386f",
+    "word": "大灰狼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-211193319210aea6",
+    "word": "太阳神阿波罗",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "mythology-809943c4bec77b42",
+    "word": "雅典娜",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-d90dab227db6b8a0",
+    "word": "波塞冬",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-fedd35ab51b5c3db",
+    "word": "宙斯",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "mythology-0d250941f5c0ebc6",
+    "word": "美杜莎",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-dd47b683a763e0e6",
+    "word": "三打白骨精",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-f6174cf942ffc165",
+    "word": "龙宫借宝",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-b963462804bfe0fb",
+    "word": "金箍棒变大",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-01a21368cbe92c03",
+    "word": "念紧箍咒头痛",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-c30ba5d0f4a74010",
+    "word": "芭蕉扇扇飞",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-d597137e17bf422f",
+    "word": "猪八戒背媳妇",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-c6a05178a05aa8eb",
+    "word": "真假美猴王",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-9a5e24331ed51bc4",
+    "word": "三借芭蕉扇",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-7c9cf310616d3699",
+    "word": "偷吃人参果",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-7ffc8076474bf9c1",
+    "word": "盘丝洞蜘蛛精",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-476149c545333053",
+    "word": "月老牵红线",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-da4c347b94e1e420",
+    "word": "财神撒金币",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-15fea0542b62d9c8",
+    "word": "阎王生死簿",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-a030d2396cf80104",
+    "word": "黑白无常勾魂",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-72c15f5f792c43b7",
+    "word": "喝孟婆汤",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-41c17d52529c54c7",
+    "word": "走奈何桥",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-3b4ee9ee9708e188",
+    "word": "钟馗捉鬼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-56d40fa200640de7",
+    "word": "门神秦琼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-696fe96da4a91145",
+    "word": "土地公钻地",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-7c7af2cf77adda5b",
+    "word": "龙王打喷嚏",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-581096b5daa11df7",
+    "word": "玉兔捣药",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-0a62155c65c04002",
+    "word": "吴刚伐桂",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-a010c4b3dc8b2a7b",
+    "word": "四海龙王聚会",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-5ec462e38e585ee9",
+    "word": "雷公电母打雷",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-a1a68d8aa8cc9b89",
+    "word": "千里眼顺风耳",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-69629974c30a5800",
+    "word": "哮天犬追兔",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-45434c63708e1bd9",
+    "word": "二郎神开天眼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-62c5b1a0b2330db9",
+    "word": "脚踏风火轮",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-f75be0469e2aca2b",
+    "word": "挥舞混天绫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-6c551eb2f7b17a1d",
+    "word": "白娘子盗仙草",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-88824b9adcafe2ca",
+    "word": "法海不懂爱",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-f10cd3a26ea2bc4d",
+    "word": "水漫金山寺",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-8b97c2a192588c3a",
+    "word": "雷峰塔镇压",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-ebd680ce492a7ed8",
+    "word": "断桥借伞",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-77effc7c39149dcd",
+    "word": "小青护主",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-e7d061356c367646",
+    "word": "许仙吓晕",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-4027d438e2de1268",
+    "word": "七仙女下凡",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-7670b028ce809572",
+    "word": "偷藏羽衣",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-25a1c1682ae6524f",
+    "word": "鹊桥相会",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "mythology-e75cc097a54a436f",
+    "word": "说谎鼻子变长",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-34f74d8820737f84",
+    "word": "小红帽遇恶狼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-b6291470ea9b9539",
+    "word": "大灰狼扮外婆",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-03d47dc154d93ec1",
+    "word": "猎人剖狼肚",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-400ddbda8c14ed26",
+    "word": "灰姑娘水晶鞋",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-dbbeed893dde0e9a",
+    "word": "南瓜变马车",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-228fb313a600f008",
+    "word": "美人鱼变泡沫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-94ca28d938a2f9ae",
+    "word": "用声音换双腿",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-3e3587af8eb0e5ee",
+    "word": "走路像踩刀尖",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-7d850aefbf8322b5",
+    "word": "小王子护玫瑰",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-b259814e8d1dfa11",
+    "word": "小王子驯狐狸",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-fcecececc5ad7ae2",
+    "word": "掉进兔子洞",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-8bfd386f7b4216cc",
+    "word": "喝药水变小",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-64e751e53368374f",
+    "word": "吃蛋糕顶屋顶",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-45b875af2d5a8eca",
+    "word": "柴郡猫露嘴笑",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-1a60340ff59990d2",
+    "word": "红桃皇后砍头",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-cd32559abb92adc6",
+    "word": "扑克牌刷红漆",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-26bdbadc5c737fd3",
+    "word": "彼得潘长不大",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-30d3655aa10d0abf",
+    "word": "船长怕鳄鱼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-edd538410f32a091",
+    "word": "撒仙尘飞起来",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-70e0517910808994",
+    "word": "稻草人找脑子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-941a1a896248851f",
+    "word": "铁皮人找颗心",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-ad7096038109d464",
+    "word": "狮子找勇气",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-4f84a7d27b88ab20",
+    "word": "女巫骑扫帚",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-a55c8ff3df2eb951",
+    "word": "水晶球看未来",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-1b16feca7d56a3d0",
+    "word": "魔杖变白鸽",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-f6d3dbc37d531b56",
+    "word": "阿拉丁擦神灯",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-52c14f1d70b41302",
+    "word": "灯神冒黑烟",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-3bb2737fd88af72a",
+    "word": "许三个愿望",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-b52b8098868e3938",
+    "word": "飞毯天上拐弯",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-2c013cc2ef052c18",
+    "word": "芝麻开门",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "mythology-e0c73a5efef78ec7",
+    "word": "强盗藏油罐",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-cc27826103cec4a6",
+    "word": "母鸡下金蛋",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-ef7e677d94ffe0a2",
+    "word": "砍断魔豆藤",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-d1dfe16859efdeac",
+    "word": "穿靴子猫行礼",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-51fddf8fd08d2c1d",
+    "word": "纺锤刺破手指",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-ab38498ed67bbcc8",
+    "word": "城堡睡一百年",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-9e6edd276e393013",
+    "word": "王子劈荆棘",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-5357e44dbee9f4d9",
+    "word": "青蛙捡回金球",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-e7ef23530c840834",
+    "word": "天鹅织荨麻衫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-76b07cad08705a41",
+    "word": "吹倒草屋木屋",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-b1ad58573b28c4f4",
+    "word": "砖头房吹不倒",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-8c665de281359679",
+    "word": "狼掉沸水锅",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-b4b94908a9c1f74b",
+    "word": "老巫婆糖果屋",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-ffa67e97574f946a",
+    "word": "撒面包屑找路",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-881f1c227002900f",
+    "word": "三只羊过桥",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-6b0971a7b0646b63",
+    "word": "火鸟掉金羽毛",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-ca8534eacc0cc6e1",
+    "word": "牧童吹笛招羊",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-1c0ded97a1276ec9",
+    "word": "玻璃山滑下",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "mythology-132dab353da4a249",
+    "word": "魔笛吹起跳舞",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-813fe6078a8920cd",
+    "word": "魔豆长上云端",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "mythology-02ef98df59915ae0",
+    "word": "宙斯手握闪电",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-dc5c749dceac195c",
+    "word": "雅典娜披战甲",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-81d5b74c6ce080e9",
+    "word": "波塞冬三叉戟",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-88c841d6b7618236",
+    "word": "阿波罗太阳车",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-1fbdd68f7e5007d1",
+    "word": "丘比特爱神箭",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-688d2a9f83fa6bc9",
+    "word": "美杜莎毒蛇发",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-fb250eb004d666df",
+    "word": "对视变成石头",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-3f8da15cf17c44ba",
+    "word": "盾牌反射视线",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-363d811ed0abf5b6",
+    "word": "蜡翼飞高融化",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-3c3264dfe68adff8",
+    "word": "伊卡洛斯坠海",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-edaab65cfb2a7ecf",
+    "word": "特洛伊木马",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "mythology-6b1b2a05917b8866",
+    "word": "半夜爬出开城门",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-3837bb593dbfd26b",
+    "word": "阿喀琉斯之踵",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-3a7900683330523f",
+    "word": "西西弗斯推石",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-40eded12f8b0320b",
+    "word": "巨石滚落重推",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-8a9f4b92a3f75b85",
+    "word": "普罗米修斯盗火",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-26c14900f0aae9d6",
+    "word": "潘多拉魔盒",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "mythology-74ae5ed9c6789cc5",
+    "word": "希望留在盒底",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-fdd966ac720b7e54",
+    "word": "桅杆听塞壬歌",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-2c360a86e6b9024d",
+    "word": "雷神妙尔尼尔",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-0f1fa25f7904801a",
+    "word": "洛基变形捉弄",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-d059c8a7a7b4b7d2",
+    "word": "奥丁八足天马",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-174bec258e05faa5",
+    "word": "精灵张弓搭箭",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-9febd724b0e3a38f",
+    "word": "矮人锻造魔戒",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-95e8dc729e2502d3",
+    "word": "巨龙守宝睡觉",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-6233d62d101b12a2",
+    "word": "吸血鬼怕大蒜",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-e9aa3b93c24ebe10",
+    "word": "狼人月圆变身",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-6f18925094022668",
+    "word": "湖怪探长脖子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-c65ff979961d44d6",
+    "word": "弥诺陶洛斯迷宫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-83f0f0ea8d6eed56",
+    "word": "红线走出迷宫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-f9f307777a70d004",
+    "word": "珀耳修斯斩蛇妖",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-09ee732ae5f8e533",
+    "word": "金羊毛远征",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "mythology-c8311d942a3b007d",
+    "word": "圆桌骑士拔剑",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-df845636a2ab43f2",
+    "word": "亚瑟王石中剑",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-d982a5e4c69e982b",
+    "word": "梅林施展魔法",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-9f02d8b490cad496",
+    "word": "九尾狐化人形",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-e80e4ca78df0e916",
+    "word": "麒麟踏祥云",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "mythology-e3daea7d107f591c",
+    "word": "凤凰浴火重生",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-789bdbc9f355b3cd",
+    "word": "玄武镇守北方",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-cb16465c2c6e4ae6",
+    "word": "白虎啸震山林",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-d064aa03a80bf3a5",
+    "word": "青龙腾云驾雾",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-44816dfa48600bc0",
+    "word": "朱雀展翅南飞",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "mythology-5c0fce45c71eb480",
+    "word": "刑天舞干戚",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "mythology-33dd7799701727d7",
+    "word": "共工怒触不周山",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-0f0d498290fd4a8f",
+    "word": "夸父丢杖化桃林",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-046b7a96b9385f2a",
+    "word": "沙僧",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "mythology-fd481094e7b539ab",
+    "word": "唐僧师徒",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-a941334c48053616",
+    "word": "白龙马",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-3c19a73c9e8946bb",
+    "word": "金箍棒",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-5c64858b28955144",
+    "word": "紧箍咒",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-8c20c5d7a2113f74",
+    "word": "芭蕉扇",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-1f71e811dc7b6aa9",
+    "word": "筋斗云",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-199635cef88ce12f",
+    "word": "七十二变",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-ed790f9c3c3ca60d",
+    "word": "火眼金睛",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-c793bfe32e8c83c9",
+    "word": "天兵天将",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-55be9223950deb8b",
+    "word": "如来佛祖",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-b7f641543d67bbda",
+    "word": "月老",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "mythology-ec12712d61c90707",
+    "word": "土地公",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-2dc8ac2ce99c2397",
+    "word": "财神爷",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-bbcbeeb6d1e773a7",
+    "word": "灶王爷",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "mythology-61f7ceb1d4fd0667",
+    "word": "门神",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "mythology-bb10fecdeaf36192",
+    "word": "黑白无常",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "mythology-3b8f25caedea6a88",
+    "word": "夸父追太阳",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-58a55b6a78751f6a",
+    "word": "精卫衔石子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-81a9bf8f02bac307",
+    "word": "女娲炼五色石",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-24d279c8704fe5d4",
+    "word": "盘古举斧劈天",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-3b29bd9150c48da1",
+    "word": "嫦娥抱玉兔",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "mythology-133857e4ea9c66a0",
+    "word": "后羿拉神弓射",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-80c074b0963b90aa",
+    "word": "神农遍尝百草",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-04633cb13d986ddf",
+    "word": "大禹三过家门",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-b2d3350c57215f6d",
+    "word": "愚公背锄挖山",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-20d60666f25ec2ff",
+    "word": "哪吒闹东海宫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-08ffc3e8b9139dcd",
+    "word": "沉香举斧劈山",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-4ad99657b00b1fa3",
+    "word": "八仙各显神通",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-3fc2d564eecd97fb",
+    "word": "白娘子遇许仙",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-7634dab63df3b178",
+    "word": "小红帽篮装点心",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "mythology-ba35c3592fc94033",
+    "word": "三只猪盖砖房",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-5ce83dacbf10197d",
+    "word": "丑小鸭照水面",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "mythology-39ea41abd8fa5b84",
+    "word": "拇指姑娘睡花瓣",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "mythology-c4a7061f7efeab5b",
+    "word": "悟空三打白骨精",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-07fd5aad7578825b",
+    "word": "真假美猴王分辨",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-3fc469040fdeb5fd",
+    "word": "三借芭蕉扇熄火",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-5bc54620d4eec9f4",
+    "word": "牛魔王现大白牛",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-1e85b5900b65eb6f",
+    "word": "红孩儿喷三昧火",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-c27f6e9544e84d7f",
+    "word": "偷吃镇元人参果",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-92f6325bdf0b499a",
+    "word": "猪八戒高老庄娶亲",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "mythology-a0bffd8062b28f27",
+    "word": "盘丝洞七蜘蛛精",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-a291a5cd4ed0db3a",
+    "word": "二郎神变化斗悟空",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "mythology-3da3ca6b81cedf97",
+    "word": "哮天犬咬住猴腿",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-37a2d7a34a9173bf",
+    "word": "雷公电母起雷电",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-7a9e5076c47ef7de",
+    "word": "千里眼顺风耳探",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-aabec25b3ec03cf9",
+    "word": "东海龙王献定海针",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "mythology-2736d96f8916db58",
+    "word": "黑白无常锁魂链",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-6a11252618ac7fe3",
+    "word": "奈何桥头喝孟婆汤",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "mythology-56fad93ce12ddbe7",
+    "word": "宝莲灯发出七彩光",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "mythology-b27df3def40afeef",
+    "word": "法海金钵收白蛇",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-b88546739bb96aee",
+    "word": "水漫金山波涛涌",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "mythology-bef18b29963d1a30",
+    "word": "海的女儿不忍刺王子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-abb42aa5eb8935ad",
+    "word": "化作泡沫升上天空",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "mythology-620471b78b0cb666",
+    "word": "小王子驯服小狐狸",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "mythology-b152c7384ae14310",
+    "word": "绿野仙踪找魔法师",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "mythology-4402c4c22c6434c3",
+    "word": "稻草人终于有脑子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "mythology-9aef1052dcefe68c",
+    "word": "铁皮人得到红心",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-1393af4f4d039142",
+    "word": "胆小狮获得勇气",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-d537a4d45dabaf75",
+    "word": "阿里巴巴喊芝麻开门",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-bb38bc75d2b70036",
+    "word": "强盗在油罐里被煮",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "mythology-b8943dd5e0e47567",
+    "word": "穿靴子猫骗过食人魔",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-4347a8d99e87d641",
+    "word": "吹魔笛引走全城老鼠",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-d7295c8d5e9933f6",
+    "word": "不遵守承诺引走孩子",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-4f20a22eaf72d76f",
+    "word": "宙斯变天鹅下凡",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "mythology-391c8396f9030b97",
+    "word": "美杜莎与盾牌镜面",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "mythology-bdaa4dd12c6d50fe",
+    "word": "忒修斯走米诺斯迷宫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-503ebbda38b31899",
+    "word": "红线团指引走出迷宫",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-1d2ad7169e6b58f0",
+    "word": "普罗米修斯受啄肝刑",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "mythology-fd0c7614d24beeaf",
+    "word": "潘多拉释放世间灾厄",
+    "catId": "mythology",
+    "cat": "神话童话",
+    "level": 4,
+    "len": 9
+  }
+]

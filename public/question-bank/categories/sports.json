@@ -1630,5 +1630,373 @@
     "cat": "运动娱乐",
     "level": 4,
     "len": 3
+  },
+  {
+    "id": "sports-8789938a5e0e8a3e",
+    "word": "跳高起跳",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "sports-b78fe542b6fb4616",
+    "word": "立定跳远",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "sports-2d4057a378eb8cb9",
+    "word": "推铅球",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "sports-d9d3c8733d10cfcd",
+    "word": "掷标枪",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "sports-39f9a7265be67532",
+    "word": "蹦床运动",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "sports-0bde265d3e4db730",
+    "word": "短道速滑",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "sports-0c1550e3b85e616b",
+    "word": "速度滑冰",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "sports-87da7a6be0d585d0",
+    "word": "冰壶比赛",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "sports-67c42b00edb51b5f",
+    "word": "冰球对抗",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "sports-df49ad17c8323578",
+    "word": "击剑比赛",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "sports-f2edc478456b7be3",
+    "word": "双人跳水",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "sports-3302c7a9ee2db926",
+    "word": "十米跳台",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "sports-7311ae5f6bc87781",
+    "word": "高低杠动作",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-f552f47bbad2b3d5",
+    "word": "平衡木翻滚",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-59f0268fea6084e4",
+    "word": "鞍马旋转",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "sports-f381e948a7e23617",
+    "word": "吊环十字支撑",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "sports-5d0a704f466dc214",
+    "word": "自由体操空翻",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "sports-e51a1bd09200be0f",
+    "word": "三千米障碍",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-6827c18594c4fd59",
+    "word": "现代五项",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "sports-032d035afd23ecf1",
+    "word": "皮划艇激流",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-c6c2e753011ebe7a",
+    "word": "帆船迎风航",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-5a413861be716f96",
+    "word": "马术盛装舞步",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "sports-eb16c25fbfad8dcd",
+    "word": "马术障碍赛",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-99d1afa889a84d49",
+    "word": "飞碟射击",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "sports-f0367fdb3573148c",
+    "word": "双向飞碟",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "sports-b8aeadc3481933d0",
+    "word": "射箭反曲弓",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-a9e37820e0a1e8be",
+    "word": "拳击勾拳躲闪",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "sports-8ad172947b60403d",
+    "word": "摔跤抱摔压制",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "sports-a8acaca465783878",
+    "word": "柔道一本胜",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "sports-40bb67c331aebc6d",
+    "word": "花滑四周跳",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "sports-e090fe71c7487352",
+    "word": "冰壶擦冰喊停",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-e2ab04726e28fc53",
+    "word": "斯诺克清台",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "sports-c2c85fbaae54a710",
+    "word": "斯诺克做斯诺克",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "sports-8efec0d8e0c57802",
+    "word": "乒乓球擦边球",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-2ed50a1ba99d7271",
+    "word": "羽毛球假动作放网",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "sports-2d0f19d12365946e",
+    "word": "网球发球上网",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-608006e81c05203e",
+    "word": "网球抢七大战",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-bbd8210d625f947b",
+    "word": "排球背飞扣杀",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-cef14baddc64820f",
+    "word": "排球自由人鱼跃",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "sports-be57b995c1432d22",
+    "word": "篮球空中接力",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-1f22ae601610a8ba",
+    "word": "篮球欧洲步上篮",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "sports-fbeabd82ee3f3d23",
+    "word": "篮球后撤步三分",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "sports-4c71628f76ada4a6",
+    "word": "足球倒挂金钩",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-6fddefc2cc8c3e38",
+    "word": "足球任意球电梯",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "sports-1a3ad5714ef9d020",
+    "word": "足球点球扑救",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "sports-03ec65c3ce4dc7f4",
+    "word": "棒球本垒打跑垒",
+    "catId": "sports",
+    "cat": "运动娱乐",
+    "level": 4,
+    "len": 7
   }
 ]
