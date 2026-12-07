@@ -1702,5 +1702,301 @@
     "cat": "日常生活",
     "level": 4,
     "len": 4
+  },
+  {
+    "id": "daily-207fee6f3b660063",
+    "word": "叠被子角",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "daily-7a7a124297ff0d1a",
+    "word": "晾晒衣架",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "daily-549ac5d8102bb4e3",
+    "word": "换床单被罩",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-f8089347ce6c2173",
+    "word": "通下水道",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "daily-50f575bf5a03cd7e",
+    "word": "除水垢水壶",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-495ae1af21b681e3",
+    "word": "清理油烟机",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-28e36888dff28ab3",
+    "word": "洗空调滤网",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-003c8df90f66020b",
+    "word": "冰箱除霜",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "daily-63cb9d2779434884",
+    "word": "整理换季衣服",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "daily-a0e6f7e6cf258425",
+    "word": "真空压缩袋",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-a37b50bc7315e284",
+    "word": "给绿植浇水",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-75e9bd7076da49d7",
+    "word": "给花盆松土",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-9454c2ab8d73273e",
+    "word": "缝补脱线袖口",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "daily-23b89a341820735c",
+    "word": "给皮鞋打油",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "daily-02395cfb79357f71",
+    "word": "蹲守物业群通知",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-fc81840fa04a9484",
+    "word": "半夜找苍蝇拍",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "daily-02012489418e84b3",
+    "word": "拆快递盒攒纸箱",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-902c3c86ec2bb473",
+    "word": "囤纸巾塞满床底",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-0a33ae07275a2afd",
+    "word": "分类回收塑料瓶",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-29789a239f153d49",
+    "word": "给外卖小哥开门",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-03339f37ea1a1017",
+    "word": "快递柜输错取件码",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-86dde12042cad32b",
+    "word": "找丢失的另一只袜",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-abdb7ede15503e17",
+    "word": "被套塞进被角打结",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-5ab1e5466f85cfb3",
+    "word": "晾衣杆卡住够不到",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-552c6f8e86f70200",
+    "word": "衣柜门滑轨脱槽",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-cf6ca3a56ff850c6",
+    "word": "马桶水箱一直漏水",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-3e325cec1c49eaf6",
+    "word": "水表倒转查原因",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-8a5ea1d0f1cc96cb",
+    "word": "燃气灶打不着火",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-8fcaf9e1c4e75936",
+    "word": "换电池发现买错号",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-30f7ffcd05ea58bb",
+    "word": "插线板插头打架",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-97ee747d8ae49746",
+    "word": "充电头拔断插脚",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-5b31f790c0539cd7",
+    "word": "遥控器失灵拍两下",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-5af2c0970ef5d8c5",
+    "word": "冰箱门没关严报警",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-6008e463f8e5e6cb",
+    "word": "洗衣机跳动移位",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-0df601b35753ada4",
+    "word": "热水器忽冷忽热",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "daily-26a4d3d85684f30b",
+    "word": "扫地机卡在椅子下",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "daily-a703f89dedb6f75b",
+    "word": "垃圾袋套不上桶沿",
+    "catId": "daily",
+    "cat": "日常生活",
+    "level": 4,
+    "len": 8
   }
 ]

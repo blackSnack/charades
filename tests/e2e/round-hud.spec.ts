@@ -1,6 +1,6 @@
 import {test,expect,type Page} from "@playwright/test";
 async function start(page:Page){
- await page.goto("./");await expect(page.getByText("3290 道题")).toBeVisible();
+ await page.goto("./");await expect(page.getByText("6000 道题")).toBeVisible();
  await page.getByRole("button",{name:/多人模式/}).click();
  await page.getByRole("button",{name:"2",exact:true}).click();
  await page.getByRole("textbox",{name:"玩家 1",exact:true}).fill("哼哼");

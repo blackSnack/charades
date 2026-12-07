@@ -1086,5 +1086,917 @@
     "cat": "搞笑情景",
     "level": 4,
     "len": 8
+  },
+  {
+    "id": "funny-30f1a5746d97f684",
+    "word": "打嗝不止",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "funny-c6e12e4399753478",
+    "word": "啃指甲",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "funny-641bec58f7a713c8",
+    "word": "抖腿",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "funny-49c8a438a20be756",
+    "word": "抠脚丫",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "funny-815fcb171fa770ac",
+    "word": "抠鼻子",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "funny-fc29dfc50a9cd8c1",
+    "word": "打喷嚏憋住",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-9a7bd957bf487f56",
+    "word": "咬舌头",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "funny-f4111cceb8a12d3c",
+    "word": "咬嘴唇",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "funny-ab9133449a14380f",
+    "word": "吸溜鼻涕",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "funny-cd66b6c3992088d0",
+    "word": "搓澡搓泥",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "funny-f9b6fd24bd3721ef",
+    "word": "敷面膜笑裂",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-9b697dc60959e1d2",
+    "word": "拿错别人外卖",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-6fed88846987dc88",
+    "word": "鞋带散差点摔",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-bb24d7d5e6174a38",
+    "word": "裤子拉链忘拉",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-cb5084f6d9f83567",
+    "word": "袜子穿成鸳鸯",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-eecaae4e80d436ea",
+    "word": "手机砸自己脸",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-0ec84760243ce07d",
+    "word": "躺玩手机砸鼻",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-59b7ffdcb6b0dd2a",
+    "word": "咬扁吸管",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "funny-565bedb845460dd6",
+    "word": "拧不开矿泉水",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-1f80a0f6d14fb84d",
+    "word": "拆快递找剪刀",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "funny-5eff3a0adce0fd1d",
+    "word": "撕胶带咬牙",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "funny-928100a92f738734",
+    "word": "拆错快递件",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "funny-76dfe6ca21b780ec",
+    "word": "备注多加香菜",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-b3245dc39bb32ac8",
+    "word": "吃火锅溅油点",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-69d7b4eb44efec45",
+    "word": "白裤坐湿板凳",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-6813a0ca279d8941",
+    "word": "洗完车下大雨",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-4aae7056a517b74e",
+    "word": "耳机勾门把手",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-a61ae3519a8546ed",
+    "word": "站起拽掉手机",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-54fd6f0072395a00",
+    "word": "拿手机找手机",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-5484acefede71a49",
+    "word": "洗发水当沐浴",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-33f28b3926f4d6e2",
+    "word": "盐当白糖放菜",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-e2c2c4d94a99f60c",
+    "word": "牙膏挤洗面奶",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-53fc8a6f20c3fa8c",
+    "word": "倒垃圾忘钥匙",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "funny-8f03b18c6e71734a",
+    "word": "挥手认错人",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "funny-cc06e36921e5e6b3",
+    "word": "对向让路撞上",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-9818ae0d3590ddb5",
+    "word": "握手对方没看",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-63a94e0ca3998673",
+    "word": "敬酒泼自己",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "funny-c1983adf6190cf7d",
+    "word": "拍照刚好闭眼",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-c788cee5e78e148e",
+    "word": "群拍没看镜头",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-88a7b731cc735f2e",
+    "word": "语音忘松手",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "funny-1497d5b39e42fcb8",
+    "word": "语音转字全错",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-5ca6dc2558ee5c9b",
+    "word": "听笑话慢半拍",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-3bf38d615cea38d8",
+    "word": "憋笑肩膀直抖",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-667ec05cc56be3a4",
+    "word": "严肃时打喷嚏",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "funny-452434c72a6e4717",
+    "word": "打瞌睡点头",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-6191bd6f00e6e01a",
+    "word": "口水流一枕头",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "funny-d95565a34ae370e7",
+    "word": "抠脚闻手指",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-84f4b26f502bd325",
+    "word": "挖鼻孔偷弹",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-4f43afdb19f8cc40",
+    "word": "放闷屁憋脸红",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "funny-d952a49347bece8d",
+    "word": "啃指甲啃秃",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-97ffa5f15088721e",
+    "word": "抖腿抖不停",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-dfe0ee2185549b90",
+    "word": "翻白眼抽搐",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-9040596918fe1ff2",
+    "word": "吐舌头做鬼脸",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "funny-28f2fd24a47fb3f6",
+    "word": "咬到腮帮肉",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-166d387c216bdcb2",
+    "word": "吸面条溅一脸",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "funny-430a60b62db691dc",
+    "word": "喝可乐打响嗝",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 6
+  },
+  {
+    "id": "funny-8138e4a7635125f2",
+    "word": "吃薯片掉渣",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-44b154e2ae329284",
+    "word": "抠牙缝菜叶",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-4bd2c3cfc0346ae4",
+    "word": "扯鼻毛飙泪",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "funny-98433edfdc9b16dd",
+    "word": "穿反T恤标签在外",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-0c41348fe0ce0430",
+    "word": "左右脚穿错拖鞋",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "funny-b28b77e983b235d8",
+    "word": "裤腰带卡住拔不",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "funny-260c52d709abfaa3",
+    "word": "帽衫绳子抽出来",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "funny-59d93c8dc40065e9",
+    "word": "袜子破洞露大脚趾",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-762ab21882fcc579",
+    "word": "睡醒头发炸成鸡窝",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-c18c8c5cad59e28e",
+    "word": "流口水醒来擦嘴",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "funny-badd33dbe0cfaded",
+    "word": "打哈欠打到下巴脱",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-3ac7b4738a123fdd",
+    "word": "打喷嚏假牙飞出",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "funny-63b60ff3766abcc6",
+    "word": "戴口罩起雾看不清",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-a366b6715ec46b10",
+    "word": "摘耳机头发挂一起",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-023840c4e91defc1",
+    "word": "拿牙刷刷错洗面奶",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-0138b206d0a20f84",
+    "word": "拿风油精当眼药水",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-5947a87d55ee3736",
+    "word": "涂护手霜拧不开瓶",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "funny-67d4a7eee582dc3c",
+    "word": "刚出门想起没锁门",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-52eb45bbb8270185",
+    "word": "上楼踩空最后一级",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-dbeb0e7d41691107",
+    "word": "踩进积水井盖溅水",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-8fece920afb4e293",
+    "word": "大风吹跑手中塑料袋",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-7bd600acf8d9f4f3",
+    "word": "追飞走的试卷狂奔",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-225fce164286ea48",
+    "word": "自动门坏了撞玻璃",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-2e95c9395cf8fe39",
+    "word": "推拉门推反方向使劲",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-c75bbd0c34cdef16",
+    "word": "进电梯忘按楼层干站",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-3ad6d7decb7f5913",
+    "word": "电梯关门伸手夹一下",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-6fee8ff18556a189",
+    "word": "扫码付款网转圈圈",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-88ce3ff19299ee59",
+    "word": "买单发现手机没电了",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-17f9f347f088b1f0",
+    "word": "打车坐错别人私家车",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-199722895facf771",
+    "word": "上错车坐了两站发现",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-47b64b5b4870c495",
+    "word": "喊服务员叫成妈",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "funny-9be950e0ef0c7569",
+    "word": "管老师喊成妈妈",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "funny-1189ec2f5fa41aa2",
+    "word": "接电话喂半天没开麦",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-9cd1adb74dc582b6",
+    "word": "发朋友圈仅自己可见",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-e5f6dc26fe10d364",
+    "word": "点赞前任三年前照片",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-57edc11d31938078",
+    "word": "手滑拍一拍老板",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "funny-8154c982e2789c91",
+    "word": "把领导拉进吐槽群",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "funny-705ce8d54e9eccca",
+    "word": "群里吐槽老板发错群",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-652261f19588538b",
+    "word": "截屏吐槽发给当事人",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "funny-0783f53f590d1169",
+    "word": "蹲厕所发现没带纸",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-a9e83d5d50d532ea",
+    "word": "蹲坑腿麻扶墙站起",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-285435225705aaab",
+    "word": "半夜起床踩到猫尾巴",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-3c6251e6cd8103ab",
+    "word": "开灯发现蟑螂在飞",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-1be7c6a0979ceb32",
+    "word": "挥拖鞋打蟑螂打空",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-3ce3506b5271a5ef",
+    "word": "拿手机拍蟑螂突然飞",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-0668adffd531c79b",
+    "word": "照镜子挤痘痘挤哭",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-804ca7f3d688f0ec",
+    "word": "敷泥膜快递员按门铃",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-23f6e5163fa5bd4e",
+    "word": "剪刘海剪成狗啃",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "funny-1c33d34ba77a79d0",
+    "word": "理发师说只修一点点",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-02aa963973400b66",
+    "word": "烫完头变成大妈卷",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-385a20cd5ad58bab",
+    "word": "裤子绷裂听见嘶啦声",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-bce751cb4113dacb",
+    "word": "翘二郎腿脚抽筋直叫",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-66d051d3ba74eded",
+    "word": "夜跑踩空跪在草坪",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-5a1de33207549615",
+    "word": "抓娃娃夹起又掉洞口",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-eb85a8eaf674a351",
+    "word": "扭蛋机卡住拍两下",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "funny-25c3ecf0b1a8ba3e",
+    "word": "买盲盒拆出最丑同款",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-a7102b937d6b10c3",
+    "word": "双十一算满减算冒烟",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "funny-e8974d08cc73b452",
+    "word": "熬夜抢券零点睡着",
+    "catId": "funny",
+    "cat": "搞笑情景",
+    "level": 4,
+    "len": 8
   }
 ]

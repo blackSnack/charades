@@ -5,12 +5,12 @@ const FILM_5_SIMPLE=["泰坦尼克号","玩具总动员","海底总动员","疯�
 test.describe("local question deduplication",()=>{
  test("persists seen words across solo and multi reloads, falls back mid-game, and keeps gameplay clean",async({page})=>{
   await page.goto("./");
-  await expect(page.getByText("3290 道题")).toBeVisible();
+  await expect(page.getByText("6000 道题")).toBeVisible();
 
   await page.getByRole("button",{name:/Solo 模式/}).click();
   await expect(page.getByTestId("seen-settings-card")).toBeVisible();
   await expect(page.getByLabel("过滤本机已出过的题")).toBeChecked();
-  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 0 / 3290 题");
+  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 0 / 6000 题");
 
   await page.getByLabel("电影电视作品").check();
   await page.getByLabel("字数筛选").selectOption("exact");
@@ -42,7 +42,7 @@ test.describe("local question deduplication",()=>{
   await page.getByRole("button",{name:"5题",exact:true}).click();
   await page.getByRole("button",{name:/下一步：选择题库/}).click();
 
-  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 2 / 3290 题");
+  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 2 / 6000 题");
   await expect(page.getByTestId("pool-count")).toHaveText("剩余 2 / 4 道未出过的题目");
 
   await page.getByRole("button",{name:/开始游戏/}).click();
@@ -86,7 +86,7 @@ test.describe("local question deduplication",()=>{
   await page.getByRole("button",{name:"返回首页"}).click();
 
   await page.getByRole("button",{name:/Solo 模式/}).click();
-  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 1 / 3290 题");
+  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 1 / 6000 题");
   await expect(page.getByTestId("pool-count")).toHaveText("剩余 0 / 1 道未出过的题目");
   await expect(page.getByText("当前筛选下的未出题不足，请重置出题记录、调整筛选或关闭去重。")).toBeVisible();
   const startBtn=page.getByRole("button",{name:/开始游戏/});
@@ -105,7 +105,7 @@ test.describe("local question deduplication",()=>{
   await page.getByRole("button",{name:"确认全部重置"}).click();
 
   await expect(page.getByTestId("seen-reset-status")).toBeVisible();
-  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 0 / 3290 题");
+  await expect(page.getByTestId("seen-summary")).toContainText("本机累计已出过 0 / 6000 题");
   await expect(page.getByTestId("pool-count")).toHaveText("剩余 1 / 1 道未出过的题目");
   await expect(startBtn).toBeEnabled();
  });

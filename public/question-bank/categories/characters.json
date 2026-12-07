@@ -1742,5 +1742,261 @@
     "cat": "影视动漫人物",
     "level": 4,
     "len": 3
+  },
+  {
+    "id": "characters-a5aadda033bf2d6a",
+    "word": "懒羊羊",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "characters-715468a8fbb73e1b",
+    "word": "红太狼",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "characters-d5f5944b84484d73",
+    "word": "杰瑞鼠",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "characters-ca347bb4bbdccf90",
+    "word": "美羊羊",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "characters-928556859ad3c3b2",
+    "word": "章鱼哥",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "characters-c7ca365adcca780a",
+    "word": "蟹老板",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "characters-b011c47547f286a2",
+    "word": "皮老板",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "characters-9ec4ef3ade5c0cdf",
+    "word": "胖虎刚田",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "characters-d9f599766c728769",
+    "word": "静香源",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "characters-58d23e3121a75bb3",
+    "word": "小夫骨川",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "characters-0ee3cea39e5facfb",
+    "word": "毛利兰",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "characters-1f866ff15e604e98",
+    "word": "小埋干物妹",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "characters-585683ca708d1373",
+    "word": "坂田银时",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "characters-b0c69a29031650ba",
+    "word": "神乐夜兔",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "characters-ed4873b840b7dfad",
+    "word": "志村新八",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "characters-34ed922f0e0f1633",
+    "word": "杀生丸",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "characters-ff3a2f3bb03ae282",
+    "word": "赫敏格兰杰",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "characters-21a32653518b2cff",
+    "word": "罗恩韦斯莱",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "characters-09a19c500f1c5ba7",
+    "word": "邓布利多",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-6a4fd155e1a05eaf",
+    "word": "斯内普教授",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "characters-97d86a0fb3996463",
+    "word": "多比小精灵",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "characters-36c3383bf350de63",
+    "word": "甘道夫灰袍",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "characters-10eb8333199660bb",
+    "word": "咕噜魔戒",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-92e65dbc40b8443a",
+    "word": "勒苟拉斯",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-a8e0e72d7bb3c8ad",
+    "word": "福尔摩斯",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-05c550eae864929a",
+    "word": "华生医生",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-1710bc0078818236",
+    "word": "莫里亚蒂",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-f07f31c56c4e7d3f",
+    "word": "亚森罗宾",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-b0c719b06a9e91d4",
+    "word": "爱德蒙唐泰斯",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "characters-a03a94d5e9af3212",
+    "word": "堂吉诃德",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "characters-b94e47df26fab569",
+    "word": "于连索雷尔",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "characters-6cfb603178f82c1e",
+    "word": "简爱小姐",
+    "catId": "characters",
+    "cat": "影视动漫人物",
+    "level": 4,
+    "len": 4
   }
 ]

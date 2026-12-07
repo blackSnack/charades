@@ -1,114 +1,150 @@
 {
   "schemaVersion": 1,
-  "bankVersion": "36802b1e6c9c6706",
+  "bankVersion": "3d995cf9dacd1401",
   "categories": [
     {
       "id": "general",
       "name": "通识百科",
       "file": "categories/general.json",
-      "count": 175
+      "count": 250
     },
     {
       "id": "daily",
       "name": "日常生活",
       "file": "categories/daily.json",
-      "count": 213
+      "count": 250
     },
     {
       "id": "actions",
       "name": "动作行为",
       "file": "categories/actions.json",
-      "count": 199
+      "count": 250
     },
     {
       "id": "animals",
       "name": "动物世界",
       "file": "categories/animals.json",
-      "count": 220
+      "count": 250
     },
     {
       "id": "idioms",
       "name": "成语俗语",
       "file": "categories/idioms.json",
-      "count": 193
+      "count": 250
     },
     {
       "id": "characters",
       "name": "影视动漫人物",
       "file": "categories/characters.json",
-      "count": 218
+      "count": 250
     },
     {
       "id": "occupations",
       "name": "职业身份",
       "file": "categories/occupations.json",
-      "count": 199
+      "count": 250
     },
     {
       "id": "sports",
       "name": "运动娱乐",
       "file": "categories/sports.json",
-      "count": 204
+      "count": 250
     },
     {
       "id": "food",
       "name": "美食水果",
       "file": "categories/food.json",
-      "count": 235
+      "count": 250
     },
     {
       "id": "funny",
       "name": "搞笑情景",
       "file": "categories/funny.json",
-      "count": 136
+      "count": 250
     },
     {
       "id": "challenge",
       "name": "高难挑战",
       "file": "categories/challenge.json",
-      "count": 184
+      "count": 250
     },
     {
       "id": "history",
       "name": "历史名人",
       "file": "categories/history.json",
-      "count": 175
+      "count": 250
     },
     {
       "id": "transport",
       "name": "交通工具",
       "file": "categories/transport.json",
-      "count": 158
+      "count": 250
     },
     {
       "id": "plants",
       "name": "植物花草",
       "file": "categories/plants.json",
-      "count": 162
+      "count": 250
     },
     {
       "id": "films",
       "name": "电影电视作品",
       "file": "categories/films.json",
-      "count": 132
+      "count": 250
     },
     {
       "id": "music",
       "name": "音乐与乐器",
       "file": "categories/music.json",
-      "count": 164
+      "count": 250
     },
     {
       "id": "travel",
       "name": "地理与旅行",
       "file": "categories/travel.json",
-      "count": 158
+      "count": 250
     },
     {
       "id": "tech",
       "name": "科技与工具",
       "file": "categories/tech.json",
-      "count": 165
+      "count": 250
+    },
+    {
+      "id": "memes",
+      "name": "网络热梗",
+      "file": "categories/memes.json",
+      "count": 250
+    },
+    {
+      "id": "games",
+      "name": "游戏电竞",
+      "file": "categories/games.json",
+      "count": 250
+    },
+    {
+      "id": "campus",
+      "name": "校园职场",
+      "file": "categories/campus.json",
+      "count": 250
+    },
+    {
+      "id": "festivals",
+      "name": "节日民俗",
+      "file": "categories/festivals.json",
+      "count": 250
+    },
+    {
+      "id": "mythology",
+      "name": "神话童话",
+      "file": "categories/mythology.json",
+      "count": 250
+    },
+    {
+      "id": "anime",
+      "name": "二次元动漫",
+      "file": "categories/anime.json",
+      "count": 250
     }
   ]
 }
