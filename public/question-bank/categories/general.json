@@ -1398,5 +1398,605 @@
     "cat": "通识百科",
     "level": 4,
     "len": 3
+  },
+  {
+    "id": "general-949d4248a2045358",
+    "word": "气压计",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-6345909a3012b095",
+    "word": "万花筒",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-400b832eca5e0533",
+    "word": "听诊器",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-af9c78c03ec46765",
+    "word": "湿度计",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-ab51cadb6ceb3f6f",
+    "word": "臭氧层",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "general-b7b26c9bdad34c10",
+    "word": "酸雨",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 2
+  },
+  {
+    "id": "general-fd1db7eb1e7b5d09",
+    "word": "日全食",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "general-f86ca343160c0c30",
+    "word": "月全食",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "general-73009e7bd9146961",
+    "word": "新陈代谢",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-2d9d7c4a23eaa929",
+    "word": "条件反射",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-96f0bdee688ac6bd",
+    "word": "墨菲定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-624cc91177c99ff6",
+    "word": "羊群效应",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-e87654b422760889",
+    "word": "测不准原理",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-aa6f8a347343cfb2",
+    "word": "热力学第二定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "general-5197cadb6b951f98",
+    "word": "万有引力定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-7b18ea843835d0f5",
+    "word": "气压表",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-7f6d461ea4a10b46",
+    "word": "水银柱",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-d4b8459d0f48a334",
+    "word": "避震器",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-f10fdb4fb3b2b91e",
+    "word": "反光镜",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "general-7eceea9e250c563c",
+    "word": "放大镜片",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "general-405d4b0a956efee6",
+    "word": "大气压强",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-c21da3955460c822",
+    "word": "昼夜交替",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-f7f9e0117602b3e2",
+    "word": "四季更替",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-c6496410d602d3d1",
+    "word": "流星划过",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-33df7b38895892f2",
+    "word": "极昼极夜",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-96eac359f658ebe1",
+    "word": "海市蜃景",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-d9e1298064618bfb",
+    "word": "水土流失",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-8ddcb1636eea6c11",
+    "word": "土壤盐碱化",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "general-4051441a163c2bc0",
+    "word": "冰川融化",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-85f7cc15dbe79ad5",
+    "word": "臭氧空洞",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-10f5b280d1b75dc6",
+    "word": "热带风暴",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-2da8545b1dfe51b8",
+    "word": "风力发电",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "general-69fa07a7d8cc86e6",
+    "word": "地球磁场",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-8f0dabfc80b48214",
+    "word": "南极北极",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-46d41fff3c522e21",
+    "word": "板块俯冲",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-2ba4a21994ae712f",
+    "word": "火山喷发口",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "general-e11cfde7fe72e6a3",
+    "word": "地震震源",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-4c9512b696cc942c",
+    "word": "海沟深度",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-2510160bc8da989d",
+    "word": "大陆架边缘",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "general-67559da8b274a306",
+    "word": "季风气候",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-26ce3a7d373e4a91",
+    "word": "厄尔尼诺现象",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "general-40b44aefba101c63",
+    "word": "拉尼娜现象",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "general-60335af2b9eedc7d",
+    "word": "温室气体",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-cccf601b90d12c54",
+    "word": "碳中和目标",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "general-74e16f6bc66ff084",
+    "word": "光合碳汇",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-a43231175d7e6bbe",
+    "word": "酸碱中和",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-4a1705f608a6561b",
+    "word": "氧化还原",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-8b09edb3311785cd",
+    "word": "沉淀反应",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-982a98e00dbb661d",
+    "word": "电离平衡",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "general-708551d580d41662",
+    "word": "同位素标记",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "general-03ebee9026707895",
+    "word": "催化剂作用",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "general-ea6ed43ee8cc7494",
+    "word": "海森堡不确定",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-8cc319be04f6af45",
+    "word": "双缝干涉实验",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-0d6f2d52654e7fd1",
+    "word": "光电效应规律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-221a8130519352bc",
+    "word": "洛伦兹力",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "general-542817983e6cbccc",
+    "word": "麦克斯韦方程",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-e26428bdc5b1f742",
+    "word": "卡诺热机循环",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-8a09e1b001ca3cd3",
+    "word": "开普勒第三律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-460a62b382d90c9f",
+    "word": "伯努利原理",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-c6d51e21bdbee562",
+    "word": "阿基米德浮力",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-a88343a2e00913b7",
+    "word": "帕斯卡压强",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-860d8f32cc64f1e4",
+    "word": "法拉第电磁",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-d45b4fa3a7c814c0",
+    "word": "楞次定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "general-a4845162726a87b8",
+    "word": "欧姆定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "general-4d819e2e7bffc828",
+    "word": "基尔霍夫定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-86beddad7741639e",
+    "word": "傅里叶变换",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-1e71f153826b21a9",
+    "word": "拉普拉斯变换",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-54722751fc508353",
+    "word": "贝叶斯定理",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-5706981b84c46987",
+    "word": "中心极限定理",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-238315221dae3f38",
+    "word": "大数定律",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "general-bf106d2b09800434",
+    "word": "混沌边缘",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "general-878711a3294347d8",
+    "word": "分形几何",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "general-f7e9d5bbe88a15d6",
+    "word": "拓扑不变性",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "general-85791fe48c913538",
+    "word": "哥德尔不完备",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "general-f1696a89b1e192f8",
+    "word": "图灵停机问题",
+    "catId": "general",
+    "cat": "通识百科",
+    "level": 4,
+    "len": 6
   }
 ]

@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "campus-855f3f1677f6c93b",
+    "word": "点名",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-6341fd58b849a287",
+    "word": "逃课",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-f7b592d50acbbcc7",
+    "word": "迟到",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-d1e62c5f0e9c71de",
+    "word": "早退",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-6f1bcf4a146102b3",
+    "word": "罚站",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-7c5ac856a21d1445",
+    "word": "抄作业",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-207007fad4c83c73",
+    "word": "传纸条",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-2856ba2435759edf",
+    "word": "上课睡觉",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-a57c0140792cf3a2",
+    "word": "假装记笔记",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "campus-3326d5b9f00dcebd",
+    "word": "黑板擦",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-7dcdf7106f32f169",
+    "word": "粉笔头",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-a6a00529d803772f",
+    "word": "值日生",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-6ea2fcc3fc8fc457",
+    "word": "升旗仪式",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-821d058be8819563",
+    "word": "眼保健操",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-a1d31ce9ec6e4925",
+    "word": "广播体操",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-4816d4fecc89fa21",
+    "word": "运动会",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-db96c490248b5843",
+    "word": "拔河比赛",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-c31ddf5562f956b1",
+    "word": "跳长绳",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-bc6aa1fe72ec5497",
+    "word": "丢手绢",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-72691b68e7e010de",
+    "word": "开学典礼",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-dbd8d53ab5c8d58a",
+    "word": "毕业照",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-cd1b5b5457252a4c",
+    "word": "丢学士帽",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-60c73e42c65561df",
+    "word": "借橡皮",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-1b1767440afb04ee",
+    "word": "涂改液",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-ac5893c4d37961f9",
+    "word": "交白卷",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-5941a9d8e1940fda",
+    "word": "查成绩",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-30f5ccf6c9805e6b",
+    "word": "家长会",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-806233e059f9820a",
+    "word": "发奖状",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-317a0db94b5b8216",
+    "word": "打卡",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-adf0a73dba058f0a",
+    "word": "迟到扣钱",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-a270e67b50f45bc2",
+    "word": "加班",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-b406359aa585c4bc",
+    "word": "开会",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-db726d43e89d61cc",
+    "word": "做PPT",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-b15c42776a94beba",
+    "word": "发邮件",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-3916609520739217",
+    "word": "打印文件",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-7073024ee1cee45f",
+    "word": "复印",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-7dc2d4b94c922fbd",
+    "word": "装订",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-8a833efe93a0ea26",
+    "word": "工牌",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-df4fb745c4abdc7e",
+    "word": "午休",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-0694b47e5cd16ba2",
+    "word": "带饭",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-d4507ecfd49d737d",
+    "word": "点外卖",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-7e79ce222b5ba456",
+    "word": "拿快递",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-ecfc7f855c8f0f82",
+    "word": "发工资",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-2cbdbdcd23d74fd7",
+    "word": "年终奖",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-7abf8b91adb72551",
+    "word": "团建",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "campus-094165b26762d6eb",
+    "word": "老师走到背后",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-369fbf1806cdc678",
+    "word": "假装看黑板",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-a868d52218f73e1b",
+    "word": "眼神躲避提问",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-086942db49846cb2",
+    "word": "同桌借半块橡皮",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-9c03a0679dc60bd1",
+    "word": "课桌里看漫画",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-af7b296c2dbed351",
+    "word": "被子蒙头玩手机",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-05bf28e833719060",
+    "word": "宿管阿姨查寝",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-96481d30e35d08db",
+    "word": "熄灯赶作业",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-27108cd972bebc2d",
+    "word": "图书馆抢座",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-eb883a8e0cf07edf",
+    "word": "食堂打饭手抖",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-2cd301ad24ff99cd",
+    "word": "抢不到选修课",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-ba192d7b1a45a168",
+    "word": "体育课八百米",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-d342e4cb1b85c8ea",
+    "word": "引体向上挂零",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-3ba94ce6a22bad3b",
+    "word": "考前突击背书",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-b253dc0be8722a3e",
+    "word": "划重点",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "campus-639c23c41b4bb1a1",
+    "word": "全书都是重点",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-042e959af85776e2",
+    "word": "开卷考试翻不到",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-1d0669330e8d06ed",
+    "word": "交卷最后一秒",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-79a4fc5cf1d453bf",
+    "word": "四六级忘带耳机",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-e52e9b5fb7ada193",
+    "word": "论文查重率太高",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-9dd718ad01d59fc7",
+    "word": "导师已读不回",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-20bbf0a083b6caca",
+    "word": "改第18版论文",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-fc38a1be1a615815",
+    "word": "答辩紧张忘词",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-15a5e51161307bdc",
+    "word": "早八人赶地铁",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-1107498b743b45a0",
+    "word": "电梯门夹公文包",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-bc9386eb63bf43c5",
+    "word": "打卡最后一秒",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-39ab370525beec44",
+    "word": "咖啡洒在白衬衫",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-de6176b5358a0610",
+    "word": "Excel报错",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-d3780b059e973b67",
+    "word": "电脑蓝屏没保存",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-5ca5c39b135d7ffb",
+    "word": "PPT放映卡死",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-7db6c23b76bc87d1",
+    "word": "忘记关麦克风",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-1364b3d4a6ca47dc",
+    "word": "共享屏幕社死",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-01231d0b63cda496",
+    "word": "发错微信群",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-7a31ac7e24546988",
+    "word": "撤回两条消息",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-ff576220a270a681",
+    "word": "老板突然拍肩膀",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-5ae3a0ac73b0df60",
+    "word": "秒切工作界面",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-39095d3ba8a3f281",
+    "word": "带薪上厕所",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-c0339ed2a1c5d876",
+    "word": "茶水间八卦",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-7a662640e14ba54a",
+    "word": "借口去接水",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-629fa8a89fc34136",
+    "word": "假装很忙敲键盘",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-ea4d59a0e56e937f",
+    "word": "头脑风暴",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "campus-ba198dc92fae1b76",
+    "word": "画大饼",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "campus-4e731395a3ec01fa",
+    "word": "画流程图",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "campus-f0e891bd0cab501c",
+    "word": "复盘总结",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "campus-f2c50cd4052d2521",
+    "word": "对齐颗粒度",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-2fb49ada10d2c791",
+    "word": "后排靠窗王的故乡",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-ca759ec743d4d68d",
+    "word": "老师点名全班低头",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-3b5afcaa8d435730",
+    "word": "被点名原地石化",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-0a48ccb09d36708c",
+    "word": "叫醒睡过头同桌",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-177c6aabbb8d2ef1",
+    "word": "笔掉地上捡半天",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-2d8999f6eb0b8e32",
+    "word": "用书立当挡箭牌",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-7f94683c97279d97",
+    "word": "下课前收拾书包",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-b9e8511e494c455e",
+    "word": "体育课换数学课",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-9aedde52698835c4",
+    "word": "后门小窗的眼睛",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-192fc1b8847860ff",
+    "word": "军训踢正步顺拐",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-d005ee23edeb6088",
+    "word": "军训晒成两截色",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-95d737129bcf4fdb",
+    "word": "教官叠豆腐块",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-4df554596a3e2d37",
+    "word": "校门口带早餐",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-b857ee415f798549",
+    "word": "宿舍停电集体喊",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-d7f21d42dd2085af",
+    "word": "期末周通宵背书",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-de736fbfd82ddd08",
+    "word": "查成绩先看及格",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-7d811c00e54d701d",
+    "word": "社团招新发传单",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-2132460d477b51fa",
+    "word": "实习生第一次接电",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-7a5fe93bebf2744b",
+    "word": "新人入职领电脑",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-d7dcb32f2608a50a",
+    "word": "周报写三页水字",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-6c66498dbd658101",
+    "word": "月度汇报念PPT",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-183e117c9a315f2e",
+    "word": "甲方需求又改了",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-9a25ec0da0f27877",
+    "word": "五彩斑斓的黑",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-d95e52e9c2d9492e",
+    "word": "既要又要还要",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-984ed80fc0c5cb4e",
+    "word": "下班前五分钟来活",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-cf7d24956a9847b9",
+    "word": "周五傍晚临时开会",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-794e65c70ac2d25f",
+    "word": "假期收到工作消息",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-12ca8ed84d5cb2ee",
+    "word": "请假条凑一百字",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-2a514f5ceeba2bbd",
+    "word": "病假撞见同事",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-d6abd2d9d1b1874a",
+    "word": "电梯里偶遇领导",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-302e52f8cefaae30",
+    "word": "配合领导讲笑话",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-2f104510c0165a7a",
+    "word": "年会抽中谢谢参与",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-dcfa5ed7b4149646",
+    "word": "年会抓去跳舞",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-5d9b3c802dd10fc3",
+    "word": "团建爬山累趴下",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-c3e0782a66d6a152",
+    "word": "破冰游戏好尴尬",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-c29e4ba413620db9",
+    "word": "全员鼓掌迎新方案",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-89fe45bf08670b47",
+    "word": "工位摆满养生零食",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-5050ad4893dd3591",
+    "word": "下班秒关电脑",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-b25686afdf78748f",
+    "word": "背双肩包光速跑路",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-6b5a4d5aabcffb0d",
+    "word": "早读课假装张嘴",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-f2278693554abf3a",
+    "word": "背课文偷瞄同桌",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-18831edca7329a2a",
+    "word": "数学老师拖堂",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-a251ec1de4aabfbb",
+    "word": "课堂小测突击",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-243ca8bba92b92ca",
+    "word": "黑板上做不出题",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-860f31135f3bedba",
+    "word": "互改试卷放水",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "campus-e6d1b4a3ef9e15ac",
+    "word": "离职前删桌面文档",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-65a862402618e004",
+    "word": "交接文档写十页",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-68e45b225bbef524",
+    "word": "最后一天心花怒放",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-b74395a646643e8f",
+    "word": "老板挽留画大饼",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-766104077b00f8d2",
+    "word": "涨薪五百谈一小时",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-f57a757064eec19e",
+    "word": "优秀员工领奖发言",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-4d35d32630d9e2cc",
+    "word": "绩效面谈被劝退",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-d91506af6423f718",
+    "word": "裁员礼包N加1",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-5aad07a685c333b5",
+    "word": "简历造假被拆穿",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-52068e7d48fa35dd",
+    "word": "群面抢不过话筒",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-fed6b5ee2f1140a4",
+    "word": "无领导讨论冷场",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-00334debb4afa224",
+    "word": "压力面试怀疑人生",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-8aca4c46873aec31",
+    "word": "谈薪资双方拉扯",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-c1405ba87df2b246",
+    "word": "背调打给前同事",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-3a03bf8b82b6c861",
+    "word": "试用期压线转正",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-86e9ea88fca25ad5",
+    "word": "跨部门互相踢皮球",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-ffa4d98b2748ccf6",
+    "word": "需求评审吵成一锅",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-efb33f66aaab5250",
+    "word": "忘闭麦打呼噜",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-e03b80531cb48ac6",
+    "word": "群里回复收到扣1",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-b686a12b3b0938de",
+    "word": "全员装死不回消息",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-c84dd7b486bbeeea",
+    "word": "邮件抄送全公司",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-f243b396c76f9bc9",
+    "word": "误点回复全部",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-627abf3fb3ad39c6",
+    "word": "蹲厕太久被找",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-e57e0f3f62783774",
+    "word": "午休折叠床翻车",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-3c01f64b6fbfbc00",
+    "word": "前台外卖被拿错",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-916a2f55c1ed4a94",
+    "word": "咖啡机坏了",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "campus-1deb0490b7538e9a",
+    "word": "打印机卡纸围观",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-38257b7be19e5ad2",
+    "word": "空调太冷披毛毯",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-df5ac354dfd98eba",
+    "word": "双十一快递堆前台",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-ab19d16f8cb53d58",
+    "word": "十年同学会吹牛",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-347af9e253f22ba5",
+    "word": "早高峰挤地铁",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-f00f55edb6fe89bd",
+    "word": "共享单车车筐积水",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-7ab87b368dd1d3c5",
+    "word": "午饭不知吃啥好",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-dfd442902a8763f4",
+    "word": "三点几饮茶先啦",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-d257ed71881be3c5",
+    "word": "周报复制上周",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-d71e071e3e8b3db2",
+    "word": "上线前夜回滚",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-45052a2af08d4ced",
+    "word": "测试环境崩溃",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-b07b5e2728672756",
+    "word": "服务器半夜报警",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-b98d5504d8eb6922",
+    "word": "代码合并全冲突",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-291c8f3021bfb082",
+    "word": "还是用回第一版",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-3d2bd1e631d7be9e",
+    "word": "转正答辩好紧张",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-48da16f583b38bd8",
+    "word": "赶场考双学位",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-f6cd57e1ec05eecb",
+    "word": "保研夏令营面试",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "campus-10ffa140657be7a1",
+    "word": "考研占座大战",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-5f8318502b05a3de",
+    "word": "图书馆抢插座",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "campus-e6d471687c59b0d5",
+    "word": "交作业",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-9b2211125877cb68",
+    "word": "发试卷",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-5664e7517170bc6c",
+    "word": "改卷子",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-010951daf4623e3f",
+    "word": "写板书",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-3babf00915065763",
+    "word": "擦黑板",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-7369014b8926234d",
+    "word": "收作业",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-5830d8ee96be8d9e",
+    "word": "搬桌椅",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-3811076984d20c88",
+    "word": "大扫除",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-7fa750e8475f99e0",
+    "word": "擦窗户",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-ac4f80d00a4de6df",
+    "word": "拖走廊",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-55126b667d179e50",
+    "word": "早自习",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-255332c16eb1a549",
+    "word": "晚自习",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-1e4f6edf92669963",
+    "word": "课间操",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-a0f7fa09ec890fcf",
+    "word": "小卖部",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-caf1f095b108632b",
+    "word": "校园卡",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-bbb76e15058d2fc3",
+    "word": "食堂窗口",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "campus-1d0778b7cf8a46be",
+    "word": "自习室",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "campus-97c73adac6e875ad",
+    "word": "同桌抄笔记",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "campus-6980acd35ed30d9c",
+    "word": "借半张草稿纸",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-da1a1833db580e78",
+    "word": "传小纸条被抓",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-32eff12e5f5eb76c",
+    "word": "抽屉里偷看小说",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-3b872256d41ad9aa",
+    "word": "上课偷塞耳机",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-28ccc78f94749382",
+    "word": "袖子遮住手表",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-efd3228a9fb1e352",
+    "word": "老师转身快低头",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-4c15b25596306835",
+    "word": "突然静音全场看",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-24149117ab13f440",
+    "word": "叫起回答不知道",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-28e9bd30fe516477",
+    "word": "同桌小声给提示",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-368c6c6f30db27e4",
+    "word": "黑板前站着发呆",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-96727943a63591a3",
+    "word": "下课铃响冲食堂",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-cb18fd05e21821a5",
+    "word": "小跑抢最后红烧肉",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "campus-3fa09cb78a5bd45a",
+    "word": "打饭阿姨手不抖",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-573dea2cdd4f3841",
+    "word": "宿舍关门前百米冲",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "campus-1dacdb67d521c5d1",
+    "word": "翻墙被保安抓",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "campus-7adf5c3fae9c655d",
+    "word": "断网前赶交作业",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "campus-588fd580254a18bb",
+    "word": "早八教室后排昏睡",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-6bd74f86af485a8b",
+    "word": "教授点名帮喊到",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-50b97ac71d4f63c3",
+    "word": "一人替五人答到",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-ca1adf45e0524b37",
+    "word": "点名点到自己愣",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-6b630a2066c774bc",
+    "word": "答辩PPT翻错页",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-0d63a9e6c757be3b",
+    "word": "忘带U盘借同学",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-1196c92f5bd1404c",
+    "word": "教室电脑死机卡",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-1a31c0962a1254e8",
+    "word": "小组作业一人全包",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-8af1fd58739bd075",
+    "word": "组员划水只写名字",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-a6b8cf734c55bc7f",
+    "word": "答辩提问卡壳结巴",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-5000a87d04352801",
+    "word": "导师说再改一版",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-a25172efc5f24341",
+    "word": "改完还是初版好",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-82f0c254e3495644",
+    "word": "收到录用通知书",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-ce2d84a4d7e64caf",
+    "word": "体检抽血害怕看",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-4cd7f683e60c040e",
+    "word": "入职培训玩游戏",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "campus-08aee98338d6abff",
+    "word": "实习写日报流水账",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-8836f98a8e3509ce",
+    "word": "周会汇报紧张手抖",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-83fd2d4db1798b44",
+    "word": "甲方电话又改需求",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "campus-8432d799afeded1a",
+    "word": "早高峰地铁挤成片",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-466ab0adfb6e6990",
+    "word": "工位咖啡泼在键盘",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-7c41b96acbcb9635",
+    "word": "发错群撤回超过两分",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-e8af7a87fc45e31b",
+    "word": "在吐槽群里发现领导",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-3a6fcbc82d2fe207",
+    "word": "开会忘关麦吐槽同事",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-3039271ff28746f0",
+    "word": "共享屏幕弹出外卖单",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-05db6a850a467ee8",
+    "word": "电梯门开面对大老板",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-6d3f8636bae15cd9",
+    "word": "老板画饼听得直点头",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-dcaaa5e9e64d7b40",
+    "word": "绩效面谈聊到理想情",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-b89501e1d09b76f3",
+    "word": "团建周末占休息日",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-6c82738b5f6e0423",
+    "word": "团建拉去十公里徒步",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-838012d14d14886e",
+    "word": "聚餐敬酒词背得滚瓜",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-033d1be2c8703877",
+    "word": "领导夹菜顺便转圆桌",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-f6a35b6afdf5e209",
+    "word": "辞职信写好放抽屉",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-6ff2c113b4a81f2d",
+    "word": "交接文档写了五十页",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "campus-6538c09340eeac41",
+    "word": "办完离职手续飞奔",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-3ce411eb347bbfea",
+    "word": "最后一天清空工位",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "campus-5ef2ff3383cdef63",
+    "word": "退掉所有工作微信群",
+    "catId": "campus",
+    "cat": "校园职场",
+    "level": 4,
+    "len": 9
+  }
+]

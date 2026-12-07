@@ -55,7 +55,7 @@ test("WebGL unavailable leaves metal deck readable",async({page})=>{
  await page.getByRole("button",{name:/重置卡背/}).click();await expect(page.getByTestId("vfx-stage")).toHaveAttribute("data-revealed","false");
 });
 test("default gameplay shares fitted question typography",async({page},info)=>{
- await page.goto("./");await expect(page.getByText("3290 道题")).toBeVisible();await page.getByRole("button",{name:/Solo 模式/}).click();
+ await page.goto("./");await expect(page.getByText("6000 道题")).toBeVisible();await page.getByRole("button",{name:/Solo 模式/}).click();
  await page.getByLabel("字数筛选",{exact:true}).selectOption("exact");await page.getByLabel("字数",{exact:true}).selectOption("4");await page.getByRole("button",{name:/开始游戏/}).click();
  const word=page.getByTestId("word");await expect(word).toBeVisible();await expect(word).toHaveClass("question-word-text");await assertFitted(word);
  await page.screenshot({path:info.outputPath("default-game.png")});

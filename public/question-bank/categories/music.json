@@ -1310,5 +1310,693 @@
     "cat": "音乐与乐器",
     "level": 4,
     "len": 4
+  },
+  {
+    "id": "music-0146a7f6716a5184",
+    "word": "口风琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-8124f0c295c7eccc",
+    "word": "拨浪鼓",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-514ceaf876ae138d",
+    "word": "堂鼓",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "music-301e54bd40c94f38",
+    "word": "腰鼓",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "music-adb844170fff6cff",
+    "word": "大号",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 2
+  },
+  {
+    "id": "music-01bf2fd33079e615",
+    "word": "次中音萨克斯",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "music-32f01457f9216a5c",
+    "word": "爵士钢琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-b181d17f482b08ed",
+    "word": "弗拉门戈吉他",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "music-f9dd123b195a4e29",
+    "word": "柳琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "music-2216fc879ec7c0a8",
+    "word": "高胡",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "music-b4ebfffb23d45114",
+    "word": "板胡",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "music-4ed2061f556df5ba",
+    "word": "京胡",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "music-1f41c143a0f9a3ad",
+    "word": "编磬",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "music-47684b1ef434be05",
+    "word": "管风琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "music-e5cd819e27be9a74",
+    "word": "鲁特琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "music-b9213b63729e5a31",
+    "word": "西塔琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "music-760692e1a29d0320",
+    "word": "吉他弹唱",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-0006cfbee0359ce6",
+    "word": "钢琴独奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-5316d9d5728c66b9",
+    "word": "敲架子鼓",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-9ef3bf9ab6d0ec8a",
+    "word": "拍手打拍子",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "music-5a45450b01b14fe2",
+    "word": "踩踏板",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-d18759392f8323e2",
+    "word": "转音阶",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-c9d671e92e94aaef",
+    "word": "清唱副歌",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-5666c92d50ec4467",
+    "word": "合唱和声",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-85274da9ec3f0b60",
+    "word": "哼唱旋律",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-50b98dc2a3545a39",
+    "word": "吹口哨歌",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-f6b27ed0eb7d8a5f",
+    "word": "敲碗筷歌",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-d8a2e318633ec3f7",
+    "word": "打拍子",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-02f8ed807be816fd",
+    "word": "摇沙锤",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-996e8b38906fe39c",
+    "word": "拍铃鼓",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-12b946940af0f484",
+    "word": "敲三角铁",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-db3c9c25d9775212",
+    "word": "弹电子琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-51ce8627f4fcf2d7",
+    "word": "拉手风琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "music-53d608d257a74dbd",
+    "word": "吹竖笛",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "music-c6ccceb73b70b5ed",
+    "word": "五线谱简谱",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "music-8e9b6531a21c30cd",
+    "word": "高音谱号",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-8758bac58300edd8",
+    "word": "低音谱号",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-311ba0076d51e311",
+    "word": "四四拍节奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "music-7b4a4e45072c2256",
+    "word": "三四拍华尔兹",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "music-fc506a57e5417a32",
+    "word": "切分节奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-0d03939bd1a2d512",
+    "word": "附点音符",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-09fad0b0ec786a40",
+    "word": "休止符停顿",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "music-77e0723737add82f",
+    "word": "渐强渐弱",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-77e206b8148d3873",
+    "word": "断奏跳音",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-5ab47a599b678d1e",
+    "word": "连奏滑音",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-7bffc2602773a67a",
+    "word": "颤音抖音",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-33a10f66c3deec5e",
+    "word": "琶音分解",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-482197ae8e94de57",
+    "word": "大三和弦",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-e29a9f246154de98",
+    "word": "小三和弦",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-bfc34c141968e1fa",
+    "word": "属七和弦",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "music-bf1d0f687047ea03",
+    "word": "转调升半音",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "music-c39527a5cd6e4609",
+    "word": "移调夹夹品",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "music-908e92cc50cfafe8",
+    "word": "调音叉敲响",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "music-cc3f5057d990e64a",
+    "word": "交响乐指挥",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-384398664a6186b6",
+    "word": "首席小提琴",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-97e1baf62a024a21",
+    "word": "定音鼓滚奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-9258d2a212b3595b",
+    "word": "铜管组齐奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-7564137c8ea6dfb5",
+    "word": "木管组独奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-159454bf4453bdd3",
+    "word": "弦乐四重奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-ad50319657311d31",
+    "word": "钢琴协奏曲",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-51622a525992e3f0",
+    "word": "无伴奏重唱",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-00e942ff59ada186",
+    "word": "阿卡贝拉",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-fd92fdfcc259ff50",
+    "word": "Bbox口技",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "music-c77a4d22a81f3dd0",
+    "word": "吉他指弹",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-c96f7273c6ae0c6f",
+    "word": "贝斯Slap",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "music-54f063485c3ef089",
+    "word": "电吉他推弦",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-4c0f2d1aad8b26f6",
+    "word": "电吉他失真",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "music-5de33909bbb71462",
+    "word": "哇音踏板",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-4e421cae123f53c4",
+    "word": "鼓手加花",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-c89c1ec49ba2b7d3",
+    "word": "双踩底鼓",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-e5367f64a92146f1",
+    "word": "擦片闷音",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-8cc775bad0bbfa97",
+    "word": "唢呐一响",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "music-88565b200931d0e8",
+    "word": "巴洛克复调",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "music-d58b244b52d8c12a",
+    "word": "古典奏鸣曲",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "music-713ea5db3d2ddd34",
+    "word": "浪漫派夜曲",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "music-b3b2a6d1de9bdb80",
+    "word": "印象派全音阶",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "music-394036e9888d0b05",
+    "word": "十二音技法",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "music-20998476bf9c81b5",
+    "word": "极简主义循环",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "music-cdf04aa58bc05271",
+    "word": "爵士即兴solo",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "music-d6f9d5846272f70e",
+    "word": "布鲁斯十二小节",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "music-9741c6ceb9928b00",
+    "word": "放克切分律动",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "music-8ee8223004ea9d51",
+    "word": "波萨诺瓦摇摆",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "music-ba829e4b08ed4d76",
+    "word": "雷鬼反拍节奏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "music-11eefe6012f27a20",
+    "word": "重金属双踏",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "music-1e058f0709477c23",
+    "word": "后摇滚音墙",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "music-8dd35ac1893ab0d8",
+    "word": "合成器波浪",
+    "catId": "music",
+    "cat": "音乐与乐器",
+    "level": 4,
+    "len": 5
   }
 ]

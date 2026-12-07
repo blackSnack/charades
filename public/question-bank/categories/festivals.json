@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "festivals-ea15bd5ee830c9c2",
+    "word": "贴春联",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-8df8cfcaf53ab8a1",
+    "word": "放鞭炮",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-e71cd53e1f23acb2",
+    "word": "拜年",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-0298039f924828dd",
+    "word": "发红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-d7702e5226e2985a",
+    "word": "压岁钱",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-69ed8cd7f8709832",
+    "word": "吃饺子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-c60e75db75594b4f",
+    "word": "吃汤圆",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-b8cb84072d41fc14",
+    "word": "赏花灯",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-bea065aadff8fcc4",
+    "word": "猜灯谜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-63be105e8f909dbc",
+    "word": "踩高跷",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-dfcf88cb00f21d92",
+    "word": "剪窗花",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-4776ddd63a011cf6",
+    "word": "贴福字",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-6a124e8ee852133e",
+    "word": "守岁",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-de197841c3abfd40",
+    "word": "看春晚",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-e5f9ea2c87d0ecb2",
+    "word": "放烟花",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-950180e8baa1ef60",
+    "word": "扫尘",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-fcb333aff7c033d2",
+    "word": "置办年货",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-347ac49d744eba32",
+    "word": "赛龙舟",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-5889cff6971fad63",
+    "word": "吃粽子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-acd8490830cd6ec6",
+    "word": "挂艾草",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-f9b4692ec6792e54",
+    "word": "喝雄黄酒",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-5762f9d7996d685e",
+    "word": "赏月",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-7b1a57179d630245",
+    "word": "吃月饼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-c1babe7bcab374b8",
+    "word": "提灯笼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-cef840f5d2ee7748",
+    "word": "放孔明灯",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-01930971335e1de4",
+    "word": "插茱萸",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-cd27311aaab6e1b9",
+    "word": "登高",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-e3e673bf18c48269",
+    "word": "清明扫墓",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-5c606117c777622e",
+    "word": "踏青",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-08cbe0bc79a9bcd7",
+    "word": "吃青团",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-cd0474d15c7f8a79",
+    "word": "吃腊八粥",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-029c770011f1eba0",
+    "word": "吃糖瓜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-dda55992e47ba92f",
+    "word": "拜灶王爷",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-fb08a4e48e56b1e8",
+    "word": "迎财神",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-3dae5540b1328295",
+    "word": "抢头香",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-035ee6f464a9257e",
+    "word": "敲钟",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-692c7c3c12aa5365",
+    "word": "捏面人",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-c5b78e7a37338a74",
+    "word": "画糖画",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-c9bb7796688141a3",
+    "word": "套圈",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-b114e89184188802",
+    "word": "庙会",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "festivals-1dac23076bcc5e68",
+    "word": "打铁花",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-383e600a58679122",
+    "word": "皮影戏",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-a8ae41742fcd661e",
+    "word": "说相声",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-089d5c56c128e222",
+    "word": "唱京剧",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-1f2379f65090ba21",
+    "word": "圣诞树",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-1d6436ada43483fa",
+    "word": "正月初一拜大年",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-d9a2ef6abc03cb9b",
+    "word": "初五迎财神",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-579eb7ececd4d5d9",
+    "word": "元宵滚汤圆",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-c32620bab6d89872",
+    "word": "包饺子藏硬币",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-97c45089802942e3",
+    "word": "年夜饭团圆",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-09a331be1493c123",
+    "word": "春联贴反了",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-e2ce8662af985dfc",
+    "word": "福字倒着贴",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-861e4e0c5f666e7b",
+    "word": "财神到",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-5570fa70c31f391b",
+    "word": "恭喜发财",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-d2ab4c07e2d462d3",
+    "word": "磕头拜年",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-03d81abe8799c3bf",
+    "word": "推辞红包假装不要",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "festivals-e861ea6b9535f72f",
+    "word": "长辈硬塞兜里",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-ebf3d1c10403bf4e",
+    "word": "背古诗换红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-39aca13d07a0cafc",
+    "word": "搓麻将守岁",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-242f04abcd0ab099",
+    "word": "抢红包手速慢",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-14f975330a652aa2",
+    "word": "抢到一分钱红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-518515f672c98fe9",
+    "word": "集五福扫福字",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-44f4bd586680450c",
+    "word": "缺一张敬业福",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-5ec2c5ba6c0c238d",
+    "word": "七夕鹊桥相会",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-71bf1350642d386a",
+    "word": "牛郎织女见面",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-1d3f9478d69b6bad",
+    "word": "重阳节敬老",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-2f39dcaac68225c6",
+    "word": "冬至吃饺子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-2583cf91b19ba922",
+    "word": "冬至吃汤圆",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-e9fe0ca85c394d0d",
+    "word": "小年扫房子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-3f4eba2e1669f1b4",
+    "word": "除夕贴门神",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-b41a241c6c95e520",
+    "word": "挂红灯笼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-f551cd6f4a87e573",
+    "word": "挂中国结",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-446da0891cb4d27a",
+    "word": "绣荷包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-a0442ac4d675b3c7",
+    "word": "系五彩绳",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-cc303ddca71d675c",
+    "word": "额头画王字",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-7335704a9b104a6b",
+    "word": "立春咬春吃春饼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-036887adb91961b0",
+    "word": "二月二龙抬头",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-94516d5b9b7be0ec",
+    "word": "剃龙头剪头发",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-297780511bc0c0a3",
+    "word": "端午包四角粽",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-4ceda7ad04055919",
+    "word": "咸粽甜粽大战",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-82bec7770fcc81da",
+    "word": "五仁月饼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-c17a990e21c80a16",
+    "word": "蛋黄莲蓉月饼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-fb70a65d504ea68a",
+    "word": "冰皮月饼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "festivals-7ac43275bdab2c22",
+    "word": "中秋博饼摇骰子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-8d51538fecfbc956",
+    "word": "猜中灯谜领奖",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-616333294f3f1167",
+    "word": "打年糕",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-0023cf23340c6a89",
+    "word": "磨豆腐",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-cd5cd9efeb2ef284",
+    "word": "灌香肠",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-d5097ab285fc4776",
+    "word": "晒腊肉",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-e68fe936a0b41b25",
+    "word": "腌咸菜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "festivals-83feb57a88a061e8",
+    "word": "舞狮眨眼讨红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-f94bfa09c56b1713",
+    "word": "舞龙钻龙门",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "festivals-f1f4d38c18d039e7",
+    "word": "秧歌队扭腰甩手绢",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-aff4d6ad8ba7999b",
+    "word": "踩高跷差点崴脚",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-27087fd0dd583b0d",
+    "word": "糖画转盘转到龙",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-1132b828510675a7",
+    "word": "面人捏孙悟空",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-29d16362d113e0d8",
+    "word": "皮影戏拉竹竿",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-d142c740ad442dfb",
+    "word": "川剧变脸一秒换脸",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-e9bd812f910c61a8",
+    "word": "打铁花火星四溅",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-af7b90b9e88bd29e",
+    "word": "孔明灯挂树上",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-779a1c338dde2ef1",
+    "word": "风筝线缠一起",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-9596088a2d7de442",
+    "word": "庙门口抢头香",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-361c1e82b1573925",
+    "word": "初一不能扫地",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-677d9b88ace1a77d",
+    "word": "初一不动针线",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-d2f4d8f05f402fe6",
+    "word": "年夜饭鱼留一半",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-9acfab5c38f0cd58",
+    "word": "压岁钱妈妈保管",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-9dcfe52755235be0",
+    "word": "七大姑问成绩",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-400ed4ed89e85f9e",
+    "word": "八大姨催相亲",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-ebae5ddf02e17a57",
+    "word": "熊孩子拆手办",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-64af799bee948c65",
+    "word": "熊孩子抢遥控器",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-81b8cfd56cb1a15f",
+    "word": "春晚小品全家笑",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-3ad25b7bac421ef2",
+    "word": "烟花点火光速撤",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-11856d08b4d9061b",
+    "word": "甩仙女棒画爱心",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-b02fb0cb08b78117",
+    "word": "摔炮吓到小狗",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-40a3c6cbbb1826a9",
+    "word": "擦炮扔进铁罐",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-0ced0626b9ba6d81",
+    "word": "拜年拎牛奶礼盒",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-9d353c32c9e69c4e",
+    "word": "礼盒转送回自己家",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-b89dd519b880398b",
+    "word": "元宵灯会人挤人",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-49d969d28aa3975a",
+    "word": "花车巡游挥手",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-c347c65a4511d7a0",
+    "word": "龙舟喊号子齐划桨",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-71a6b79e515705ca",
+    "word": "龙舟鼓手拼命敲",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-d62a27a5cca9fcf7",
+    "word": "龙头抢标夺锦",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-5d99433b389ec048",
+    "word": "举手机拍圆月",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-55758cd12a434cf7",
+    "word": "月亮拍成小麻点",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-8136089ab3ffaf94",
+    "word": "赏月飘来乌云",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-19c09b84d783ecfb",
+    "word": "给祖先烧纸钱",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-be3c9849a7003ca6",
+    "word": "清明高速堵车",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-eb92beaabfc0c766",
+    "word": "春运12306刷票",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-12a25c9394eff543",
+    "word": "春运扛大麻袋",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-0fea81ce4d1f3821",
+    "word": "春节抢微信红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "festivals-8fe015ec0e9dfcec",
+    "word": "过年胖三斤",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "festivals-464c661e192da934",
+    "word": "年夜饭贴春联",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-494b126e971197a5",
+    "word": "二十八洗邋遢",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "festivals-0a082d774fa5d9ec",
+    "word": "初二回娘家",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "festivals-5325f40e4dec0332",
+    "word": "初三不出门",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "festivals-1b0b8efa168e915e",
+    "word": "花市转圈求桃花",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-9c4fc4e9f598e2a0",
+    "word": "庙会套圈十连空",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-695dfe910a0e415c",
+    "word": "灯谜偷搜手机",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-09be2fb4556ecdb0",
+    "word": "财神上香求暴富",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-00de293270ca0c7b",
+    "word": "抽到上上签狂喜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-eac84e7576625f32",
+    "word": "下下签装没看见",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-95970d68161c0dce",
+    "word": "传统婚礼跨火盆",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-230d186b0c42668c",
+    "word": "迎亲堵门做俯卧",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-7833a39990000ee6",
+    "word": "找新娘红绣鞋",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-95d8a833256254e0",
+    "word": "一拜天地二拜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-2cbbf99ece67f843",
+    "word": "掀开红盖头",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-6685b995788ddda5",
+    "word": "闹洞房起哄",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-50517a83c9f37801",
+    "word": "抓周抓到算盘",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-5a5fd965edf81b79",
+    "word": "百日戴长命锁",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-d3a87e465bb5ddf5",
+    "word": "祝寿端大寿桃",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-db2cae90f9f85241",
+    "word": "中元节放河灯",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-2fed7e223765bde8",
+    "word": "腊八醋泡翠绿",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-dfa9610480040377",
+    "word": "中秋祭月摆瓜果",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-5d3d9ced71214984",
+    "word": "九九消寒图",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-27a23e8653b5e4d2",
+    "word": "立夏斗蛋比硬",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-1aa94dfa98412945",
+    "word": "惊蛰打小人",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-4ea5cc41a48976f5",
+    "word": "清明插柳戴柳",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-161916cac07dc94c",
+    "word": "寒食节吃冷食",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-896401108ff0b474",
+    "word": "曲水流觞赋诗",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-c72cb46504f31e0e",
+    "word": "社日祭土地公",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-db2b61a098d47176",
+    "word": "泼水节泼水狂欢",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-fc7c32c10e448c9b",
+    "word": "火把节跳锅庄",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-cd5e1219aa5e5851",
+    "word": "那达慕摔跤赛马",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-3325ccd9f6e6919f",
+    "word": "歌圩节抛绣球",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-cec1a932f3d2dcbb",
+    "word": "长桌宴高山流水",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "festivals-3f38ad2877e9bfd9",
+    "word": "敬酒词接龙",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-2ba902c39e344871",
+    "word": "回门礼提烧鹅",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-a26032bd1a153f42",
+    "word": "拜月娘求姻缘",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-2fbdf7cb0b820346",
+    "word": "乞巧节穿针",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-09a8d2a41eac6230",
+    "word": "放水灯许心愿",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-c1acafc84681887d",
+    "word": "烧塔祈求红火",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-b2d35d24d07e1225",
+    "word": "摆塔迎春纳福",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-4a9c3e126fdf1297",
+    "word": "摸狮头讨彩头",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-702128836d9304e9",
+    "word": "抢孤爬柱夺旗",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-aab0dc8e1d3744b3",
+    "word": "抬轿绕境祈福",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-4dab3485371f8bf9",
+    "word": "迎春打春牛",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-4d6802cfc3537154",
+    "word": "挂桃符驱邪",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-fb7b60063e2c8e0e",
+    "word": "守岁搓麻将",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "festivals-78db0447accf6b54",
+    "word": "贴门画敬门神",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-2c5fb097a5c5f6cb",
+    "word": "除夕吃长年菜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "festivals-3bd1fe467a70d578",
+    "word": "买新衣",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-d4e2f82c1f3a6135",
+    "word": "穿新鞋",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-6f2a1521b21abb9c",
+    "word": "扫屋子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-9f6dfb4086813e27",
+    "word": "擦门窗",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-1be1c614cee1e979",
+    "word": "挂灯笼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-001ce2505ab09fc2",
+    "word": "买年桔",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-425f1a2b7c05a34c",
+    "word": "买水仙",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-5e66df148c004d82",
+    "word": "买瓜子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-131aa47048989bde",
+    "word": "炸丸子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-11694ae4807e0d90",
+    "word": "炖排骨",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-6ff95f305151595a",
+    "word": "煮汤圆",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-e5371ce7ce4a6f17",
+    "word": "包粽子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-c23ab18c7cbf8461",
+    "word": "烤月饼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-9446f04251a95be5",
+    "word": "吃长寿面",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-8489a1ea4504b382",
+    "word": "点蜡烛",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-e7b552c6fff9d1c2",
+    "word": "唱生日歌",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "festivals-df047e92033dd80a",
+    "word": "切蛋糕",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "festivals-0d75d7c41c40a002",
+    "word": "腊月二十三扫房",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-451a0c7cd88ca44b",
+    "word": "大年三十贴春联",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-1e033fe3c83c8c2f",
+    "word": "零点跨年倒计时",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-c74210dc95bba283",
+    "word": "看春晚等零点",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-0c82f2883671b4d6",
+    "word": "发语音拜年",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "festivals-e5e3aa32b87aadf9",
+    "word": "抢拼手气红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "festivals-9663c12cce8238bb",
+    "word": "手气最佳请发下一个",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 9
+  },
+  {
+    "id": "festivals-53754bc6026c6a5d",
+    "word": "红包抢到一分钱哭",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "festivals-a97cf9014c8f8ccc",
+    "word": "走亲戚提两箱奶",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-b23fa677addf4786",
+    "word": "亲戚互相塞红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-68c61a0e8ba52906",
+    "word": "小孩磕头收红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-4f5d9d5fcf327262",
+    "word": "压岁钱上交妈妈",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-cd514f15a894dadf",
+    "word": "初五放炮迎财神",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-6404b68d03c40d83",
+    "word": "元宵滚汤圆比大",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-7eaedc168db57869",
+    "word": "灯会上举花灯走",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-26b610e7d318f644",
+    "word": "猜对灯谜领小奖",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-81ddccf948fb0d17",
+    "word": "清明柳枝插门前",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "festivals-314e32512b45e7e8",
+    "word": "踏青放飞燕子风筝",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 2,
+    "len": 8
+  },
+  {
+    "id": "festivals-87154b254809b0d6",
+    "word": "贴春联上下联贴反",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-a5ee05748979a566",
+    "word": "门神贴反面对面吵",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-3166e57e555f4ec8",
+    "word": "饺子里包入一枚硬币",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-71dc34f663b4a72e",
+    "word": "吃到硬币咬到牙疼",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-97f59a288b9ae015",
+    "word": "年夜饭桌摆满十六道",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-2aaae5cffa9ab78d",
+    "word": "七大姑八大姨齐聚",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-43a364fc6f268c60",
+    "word": "问工资问对象问买房",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-f480989970672af6",
+    "word": "只能尴尬微笑夹菜吃",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-52926c17f45325aa",
+    "word": "小朋友背唐诗换红包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-97816a22865ab162",
+    "word": "推辞红包拉扯十分钟",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-f8de61ec3a5a4675",
+    "word": "最后还是装进口袋",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-b7a8a2d34d3c7a96",
+    "word": "大年初一睡到正午",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-4c715788aa6d8f16",
+    "word": "初二回娘家拎大包",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-bfdc429ec8aa30c5",
+    "word": "春节后胖了五六斤",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-2f99f6ae280bdb56",
+    "word": "逛庙会吃遍整条街",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-2b7b0f9baca3ab10",
+    "word": "举着大串糖葫芦拍",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 8
+  },
+  {
+    "id": "festivals-cbc06e9ba8a8c909",
+    "word": "看舞狮跳上高梅花桩",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 3,
+    "len": 9
+  },
+  {
+    "id": "festivals-58621a8212d7615b",
+    "word": "非遗英歌舞敲槌跳",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-fc38933232120b49",
+    "word": "潮汕游神鞭炮震天",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-d75c3a8729d7a13a",
+    "word": "西北社火踩三米高跷",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "festivals-7302193da5a6be30",
+    "word": "岭南醒狮采青吐福",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-1d1df1096db02efb",
+    "word": "佛山秋色花灯巡游",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-f936133540fd0fa3",
+    "word": "自贡彩灯海规模宏大",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "festivals-b0f34dfbcc9e3869",
+    "word": "洛阳牡丹花会赏花",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-eee838a177c88682",
+    "word": "那达慕摔跤手过招",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-921afa277f536559",
+    "word": "傣族泼水节拿水枪",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-aae5f9a79eee1eb3",
+    "word": "彝族火把节撒松香粉",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "festivals-34626b4b462345cf",
+    "word": "苗族长桌宴喝拦门酒",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "festivals-37267b64a63da105",
+    "word": "高山流水敬酒不停",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-f4342c932fa12c67",
+    "word": "冬至数九九九消寒",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-a179a04a4b5c41ff",
+    "word": "腊月初八泡翡翠蒜",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-8a58634ab53714ea",
+    "word": "二月二炒黄豆蝎子",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-e5aaf992afc78b27",
+    "word": "立秋贴秋膘炖大肉",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "festivals-4d74984c09e9e1f5",
+    "word": "秋分祭月摆苹果石榴",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 9
+  },
+  {
+    "id": "festivals-365e782272f0afc2",
+    "word": "除夕守岁通宵打牌",
+    "catId": "festivals",
+    "cat": "节日民俗",
+    "level": 4,
+    "len": 8
+  }
+]

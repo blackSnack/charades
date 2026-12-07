@@ -1318,5 +1318,685 @@
     "cat": "科技与工具",
     "level": 4,
     "len": 2
+  },
+  {
+    "id": "tech-3817285cdea2134f",
+    "word": "蓝牙耳机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-bcdeb1c7adca6d97",
+    "word": "智能音箱",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-e6295e89bdeec810",
+    "word": "电子阅读器",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "tech-6b0406e82dec5412",
+    "word": "空气炸锅",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-71364594d6548ce8",
+    "word": "运动相机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "tech-25f1f096fe93992d",
+    "word": "拍立得",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "tech-b3b78f57a26b0608",
+    "word": "三轴稳定器",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-153fdb5a1294db04",
+    "word": "电动牙刷",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "tech-9b5e3dc4a72efe72",
+    "word": "3D打印机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "tech-1846176c488bf8bd",
+    "word": "脑机接口",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "tech-856157f886c95837",
+    "word": "指纹解锁",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "tech-bbf57da0e8a1bc9e",
+    "word": "声纹识别",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "tech-3a416d9a2c899590",
+    "word": "量子计算机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "tech-dd383d3d45d2757b",
+    "word": "光刻机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "tech-0ffbac560ff40fd0",
+    "word": "航天器",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "tech-04acbecb02019060",
+    "word": "智能手机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-777314999f748f26",
+    "word": "平板电脑",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-ec6b85a218476dee",
+    "word": "台式电脑",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-8db5da3d13e23f95",
+    "word": "笔记本电脑",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "tech-627f661ad1a915db",
+    "word": "无线键盘",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-5bb2d5893385c90d",
+    "word": "蓝牙鼠标",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-4bb88d41cd8a0da9",
+    "word": "机械轴体",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-2b98e9a732e0e3f1",
+    "word": "曲面显示器",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "tech-2eb204f641acaf42",
+    "word": "显卡风扇",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-765c99063189755e",
+    "word": "固态硬盘",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-8efd8f07c5ef2549",
+    "word": "移动电源",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-4e17b32cb09d5801",
+    "word": "快充插头",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-7b356a65bec3305f",
+    "word": "磁吸充电",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-d84c801948b830e2",
+    "word": "数据线打结",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "tech-db04b404f5fe9fa8",
+    "word": "蓝牙音箱",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-fda89588b16c469c",
+    "word": "降噪耳机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-fd1bc385859c3187",
+    "word": "骨传导耳机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "tech-0b79032c5b16b4b1",
+    "word": "智能门锁",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "tech-ac0b79f6dc2251f0",
+    "word": "激光打印机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-9028bd1a5423e608",
+    "word": "热敏打印机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-fee631093c608e85",
+    "word": "条码扫描枪",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-23344eb3b0b3004c",
+    "word": "红外测温枪",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-d59d3abb6ffbea5c",
+    "word": "电子血压计",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-21b740cb5bb3d83c",
+    "word": "血氧仪夹指",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-14ae2a571d9b12cd",
+    "word": "电动牙刷头",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-02f30f933ce1e1cd",
+    "word": "冲牙器水柱",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-da6cf27d83d94cc1",
+    "word": "筋膜枪震动",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-b723ddb4bc143116",
+    "word": "美容仪导入",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-8ede0636bf220faf",
+    "word": "墨水屏护眼",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-d4a788dc17163505",
+    "word": "数位屏画画",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-ada97443b6979b1d",
+    "word": "提词器屏幕",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-90acfa1f20a34bdd",
+    "word": "直播补光灯",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-8fa8850421eedd67",
+    "word": "声卡调音台",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-003af547cbf8efc1",
+    "word": "领夹麦克风",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-b9e3d7e80fff3afa",
+    "word": "防喷罩录音",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-abe71c433aea7d12",
+    "word": "三脚架云台",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "tech-1556304f1f82cc21",
+    "word": "运动相机防水",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "tech-f3315713c68c921e",
+    "word": "虚拟现实头盔",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-8b2d3c5a1091c62f",
+    "word": "增强现实眼镜",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-0dafb0862955026b",
+    "word": "空间计算交互",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-3699a297bafe7283",
+    "word": "手势隔空操作",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-6c1dab7d042e89a6",
+    "word": "眼动追踪校准",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-6be621081a89bf8d",
+    "word": "动作捕捉服",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "tech-f251e0ff1838ebdb",
+    "word": "数字人驱动",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "tech-37ecab807d658f27",
+    "word": "人工智能绘图",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-6e98d0f6ecf7b06d",
+    "word": "语音克隆合成",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-f557d48434228d57",
+    "word": "同声传译耳机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-0239804b1c540228",
+    "word": "自动驾驶雷达",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-0184f779fe40d030",
+    "word": "激光雷达扫描",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-21cada34d0e9936b",
+    "word": "毫米波传感器",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-7cd3e1e610835ae7",
+    "word": "超声波避障",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "tech-c506f6db33d9d5da",
+    "word": "机器狗爬楼梯",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-58b16b2d981e95d3",
+    "word": "机械臂抓鸡蛋",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "tech-599a4642458b6148",
+    "word": "协作机器人",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "tech-667de176fa1a9249",
+    "word": "柔性电子屏",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "tech-74ae21a54d96b80e",
+    "word": "极紫外光刻机",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-5e79e633076fd3c4",
+    "word": "纳米芯片制程",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-29613902c20db53b",
+    "word": "量子比特叠加",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-100eb8432ae07794",
+    "word": "量子纠缠通信",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-ec7839eb8783745b",
+    "word": "超导量子计算",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-5617d9a55b0fda09",
+    "word": "可控核聚变",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "tech-454017f7354b2e51",
+    "word": "托卡马克装置",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-29fc1d981945fb39",
+    "word": "人造太阳点火",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-7e953a6a92684313",
+    "word": "射电望远镜",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "tech-4c4ebbb2f46817b7",
+    "word": "天眼FAST",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-f056cbbb368906dc",
+    "word": "空间站对接",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "tech-009efbec2cacc754",
+    "word": "出舱太空行走",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "tech-aa5352d37dd65d70",
+    "word": "火星车着陆",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "tech-4754b90cd92ac95a",
+    "word": "小行星采样",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "tech-d44598b0ed129b80",
+    "word": "深海万米潜器",
+    "catId": "tech",
+    "cat": "科技与工具",
+    "level": 4,
+    "len": 6
   }
 ]

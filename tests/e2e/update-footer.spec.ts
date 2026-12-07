@@ -1,6 +1,6 @@
 import {test,expect} from "@playwright/test";
 test("manual update feedback does not move the version row or home actions",async({page})=>{
- await page.goto("./");await expect(page.getByText("3290 道题")).toBeVisible();
+ await page.goto("./");await expect(page.getByText("6000 道题")).toBeVisible();
  const footer=page.getByTestId("update-footer"),button=page.getByRole("button",{name:"检查更新",exact:true}),mode=page.getByRole("button",{name:/Solo 模式/});
  await footer.scrollIntoViewIfNeeded();
  const before=await Promise.all([footer.boundingBox(),button.boundingBox(),mode.boundingBox()]);

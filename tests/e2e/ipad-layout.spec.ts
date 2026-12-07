@@ -2,7 +2,7 @@ import {test,expect} from "@playwright/test";
 test("tablet landscape uses aligned two-column gameplay and portrait remains stacked",async({page})=>{
  await page.setViewportSize({width:1180,height:820});
  await page.goto("./");
- await expect(page.getByText("3290 道题")).toBeVisible();
+ await expect(page.getByText("6000 道题")).toBeVisible();
  await page.getByRole("button",{name:/Solo 模式/}).click();
  await page.getByRole("button",{name:/开始游戏/}).click();
  const layout=await page.locator(".game-stage").evaluate(el=>{
@@ -35,7 +35,7 @@ async function buttonMetrics(locator:import("@playwright/test").Locator){
 test("tablet buttons scale cleanly across non-home views while home stays unchanged",async({page})=>{
  await page.setViewportSize({width:1180,height:820});
  await page.goto("./");
- await expect(page.getByText("3290 道题")).toBeVisible();
+ await expect(page.getByText("6000 道题")).toBeVisible();
 
  // Home stays unchanged (vertical stack, original sizing)
  const soloCard=await buttonMetrics(page.getByRole("button",{name:/Solo 模式/}));

@@ -1262,5 +1262,741 @@
     "cat": "地理与旅行",
     "level": 4,
     "len": 5
+  },
+  {
+    "id": "travel-082e092c6c983c62",
+    "word": "登机口",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "travel-899615a69dd3f897",
+    "word": "安检口",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "travel-993e198591837b82",
+    "word": "行李转盘",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-6117a45019c6094f",
+    "word": "候车室",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "travel-bb3eedd54fc448e0",
+    "word": "检票口",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "travel-1ab7ad95b68992ec",
+    "word": "售票窗口",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-7021b9eb29ae9add",
+    "word": "秦始皇兵马俑",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "travel-c610240ecc7a3a0b",
+    "word": "桂林山水",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-03dfb8c4fa2e969f",
+    "word": "长白山天池",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-5e4640d467b98b0f",
+    "word": "漓江竹筏",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-10af4a717e241657",
+    "word": "大理古城",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-ff73cf5c46be2375",
+    "word": "呼和浩特草原",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "travel-a9ab68dad1e525f2",
+    "word": "埃及金字塔",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-07dae124c0d64a34",
+    "word": "马丘比丘",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "travel-e79f64400df7aa7e",
+    "word": "巴厘岛",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "travel-30d7e24a1888d231",
+    "word": "布拉格广场",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-ed103e643d87def5",
+    "word": "新天鹅堡",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "travel-47adc60591528b67",
+    "word": "撒哈拉沙丘",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-8f223b02ba859787",
+    "word": "亚马逊雨林",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-1a61853cbb218c0f",
+    "word": "东非大裂谷",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-a41dd7151f0251dd",
+    "word": "科罗拉多峡谷",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "travel-255f79ff0b4d7723",
+    "word": "冰岛蓝湖",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "travel-1ab7f8853018a6f0",
+    "word": "办理值机",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-62be12ee6b0f7b72",
+    "word": "过安检门",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-8afa49f553553f5e",
+    "word": "托运行李",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-a06c86bc4c866760",
+    "word": "查看航班",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-1180872686a609c0",
+    "word": "登机广播",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-e26551a9c4416985",
+    "word": "看舷窗云海",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "travel-23fdcb4d97df9768",
+    "word": "取行李箱",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-0c72e0a2c86171ff",
+    "word": "入住酒店",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-8c2229056b9f5149",
+    "word": "刷房卡开门",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "travel-de3236654e82087a",
+    "word": "退房结账",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-a26c9f184721d4f7",
+    "word": "买景点门票",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "travel-e67f29cbeeb7a528",
+    "word": "看旅游地图",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "travel-41c9f2f48f7535ac",
+    "word": "坐观光巴士",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 5
+  },
+  {
+    "id": "travel-1febb67d8aefff23",
+    "word": "找洗手间",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-a0a4e8099cc36eb1",
+    "word": "寄明信片",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-c6e20b9f232fb49f",
+    "word": "买纪念品",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "travel-c6875d752046632e",
+    "word": "五岳独尊泰山",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "travel-710f8c8622b445bb",
+    "word": "奇松怪石黄山",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "travel-e2b476fbe650dfad",
+    "word": "天下第一桂林",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "travel-6f9f952bd0723ce8",
+    "word": "天涯海角三亚",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 6
+  },
+  {
+    "id": "travel-c51d994ef2b9e966",
+    "word": "鼓浪屿琴声",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-d93748d0d9790c38",
+    "word": "鼓楼大街",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-e760d9eece975621",
+    "word": "南锣鼓巷",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-7f5741335b09d4f6",
+    "word": "宽窄巷子",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-d9ae445d10bd127f",
+    "word": "锦里古街",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-105733e481a1360c",
+    "word": "洪崖洞夜景",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-baa3ddb62080ea02",
+    "word": "解放碑打卡",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-9a7b89bab444ef09",
+    "word": "磁器口古镇",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-10b22ee54735d5c6",
+    "word": "兵马俑坑",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "travel-c29b2a2eaf7a416c",
+    "word": "大雁塔广场",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-6255c65157feef05",
+    "word": "回民街夜市",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-3fc44e53202a24cc",
+    "word": "华清池温泉",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-23947e5b5e5e156a",
+    "word": "莫高窟壁画",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "travel-76cb953a12a24d9d",
+    "word": "卢浮宫蒙娜丽",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-aed4220085bd5c76",
+    "word": "凯旋门香街",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-38463aa063099b70",
+    "word": "塞纳河游船",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-138b21943dab7c44",
+    "word": "圣母院钟楼",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-26cc6a6f8cd38578",
+    "word": "威尼斯贡多拉",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-87f1b3fe2c25c6fd",
+    "word": "圣马可广场",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-4e365dfbdc813cba",
+    "word": "佛罗伦萨百花",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-41558c742f631d4c",
+    "word": "罗马许愿池",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-afc8e33fb046e496",
+    "word": "西班牙阶梯",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-b915712e26d743af",
+    "word": "巴塞罗那教堂",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-78635675167ade40",
+    "word": "伦敦塔桥升起",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-2473922319553e6f",
+    "word": "大本钟整点",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-610ab17fe50255c1",
+    "word": "泰晤士河眼",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-4d5232d1aeb4416b",
+    "word": "爱丁堡城堡",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-8642f4c42677a297",
+    "word": "阿姆斯特丹运河",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 7
+  },
+  {
+    "id": "travel-293662940f822f3f",
+    "word": "布鲁日钟楼",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-dd301b2d2ab6442b",
+    "word": "维也纳金色厅",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-402c6b73022352d0",
+    "word": "布拉格天文钟",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "travel-470c3f430bb78d8a",
+    "word": "雅典帕特农",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "travel-c8029163d9096ba9",
+    "word": "穿越无人区",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-1fb1bca85715fb52",
+    "word": "重装徒步露营",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "travel-8b88af0a64985423",
+    "word": "搭防风帐篷",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-346b76161fc6dcbd",
+    "word": "高海拔缺氧",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-22d4366a84a46e45",
+    "word": "冰雪路面防滑链",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-379834347e9b0db0",
+    "word": "极地破冰船航行",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-a3966ad9c66b2983",
+    "word": "南极看企鹅",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-a04c5ac23b8af1ee",
+    "word": "北极追极光",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "travel-2582f27ef52047b1",
+    "word": "肯尼亚看动物迁徙",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 8
+  },
+  {
+    "id": "travel-afc951294d64c69b",
+    "word": "亚马逊独木舟",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "travel-82d463e6b4560068",
+    "word": "加拉帕戈斯海狮",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-62bc4ce0db20b803",
+    "word": "复活节岛石像",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 6
+  },
+  {
+    "id": "travel-8703f5d084892759",
+    "word": "佩特拉玫瑰古城",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-dc2be9e06f76dae2",
+    "word": "吴哥窟日出塔影",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-5537616ca8fc0f12",
+    "word": "撒哈拉星空露营",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-3b12f037cfa0777a",
+    "word": "冰岛黄金圈瀑布",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-ca2f8f7d3d1307d4",
+    "word": "挪威布道石悬崖",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "travel-0f535e66e9426345",
+    "word": "瑞士少女峰齿轨",
+    "catId": "travel",
+    "cat": "地理与旅行",
+    "level": 4,
+    "len": 7
   }
 ]

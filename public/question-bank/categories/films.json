@@ -1054,5 +1054,949 @@
     "cat": "电影电视作品",
     "level": 4,
     "len": 4
+  },
+  {
+    "id": "films-ae722546937fa2cb",
+    "word": "热辣滚烫",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-0468651cd6041776",
+    "word": "飞驰人生",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-cbf598f7a704f86d",
+    "word": "独行月球",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-8d4a02312afd645e",
+    "word": "人生大事",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-8730e22e4b45321a",
+    "word": "消失的她",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-153759509d16d685",
+    "word": "孤注一掷",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-b72f67415a7ce801",
+    "word": "繁花",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "films-87250c6de23aade8",
+    "word": "哪吒之魔童降世",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 7
+  },
+  {
+    "id": "films-02412aedcdc4e935",
+    "word": "长津湖",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "films-ce505cfbb54c7971",
+    "word": "第二十条",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-701a7388f9f0b356",
+    "word": "大圣归来",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-9238fbc0e1fea170",
+    "word": "雄狮少年",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-145ecf72bfba92c6",
+    "word": "大内密探零零发",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "films-1af886f35697895e",
+    "word": "逃学威龙",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-6e90940e74063996",
+    "word": "倩女幽魂",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-0776813cdf524e60",
+    "word": "新龙门客栈",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "films-66d279d7de91f923",
+    "word": "青蛇",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 2
+  },
+  {
+    "id": "films-4021248a748c7e54",
+    "word": "花样年华",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-ce774a0dc1936eb1",
+    "word": "阳光灿烂的日子",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 7
+  },
+  {
+    "id": "films-47ba94606ef0f628",
+    "word": "鬼子来了",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-b3b75fb028a86fa5",
+    "word": "人在囧途",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-0ab5261bbb3e5ef8",
+    "word": "泰囧",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 2
+  },
+  {
+    "id": "films-e0e6b05e4d2e7a38",
+    "word": "你好李焕英",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "films-45f290178b6bfe18",
+    "word": "抓娃娃",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "films-9f57c41c5e5095e5",
+    "word": "武状元苏乞儿",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 6
+  },
+  {
+    "id": "films-7f5503ba030ec5c5",
+    "word": "破坏之王",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-bf29d4d19b672e19",
+    "word": "审死官",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "films-53453a9c6094d183",
+    "word": "东邪西毒",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-cf86b34b33ba7e05",
+    "word": "阿飞正传",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-aea43b28945b9f16",
+    "word": "旺角卡门",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-0b3c3502befce6bf",
+    "word": "甜蜜蜜",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "films-e71e425b6d12c1f0",
+    "word": "纵横四海",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-11d0ef137fb6a762",
+    "word": "喋血双雄",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-09e9b2088fa07816",
+    "word": "英雄",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "films-3e7e88b5306cfa45",
+    "word": "十面埋伏",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-df89a75dbcaea052",
+    "word": "卧虎藏龙",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-23cc389a3504bfc0",
+    "word": "沉默的羔羊",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "films-0670caa26bf63eb4",
+    "word": "闪灵",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-5d91885a300d93b7",
+    "word": "发条橙",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "films-8647e666326c2785",
+    "word": "三块广告牌",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "films-4fce2b10b33257e4",
+    "word": "布达佩斯大饭店",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "films-2a76aa60a6885bc6",
+    "word": "老男孩",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "films-c5b7f0c421ee635d",
+    "word": "杀人回忆",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-91428796519802e0",
+    "word": "熔炉",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-d3dbd8506443a7c1",
+    "word": "素媛",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-fda8b996c8bfff34",
+    "word": "请回答1988",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 7
+  },
+  {
+    "id": "films-b3f1048b2d41a960",
+    "word": "绝命毒师",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-eff9bde43260501a",
+    "word": "权力的游戏",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "films-db270e474a0a9f5d",
+    "word": "八佰",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "films-e48df74007e632b3",
+    "word": "英雄儿女",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-79e5d80f47b5475b",
+    "word": "小兵张嘎",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-f2bfd85206d4bac1",
+    "word": "地道战",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "films-0e5a444bb6a69b67",
+    "word": "地雷战",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "films-1652d9783f302e78",
+    "word": "鸡毛信",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "films-b1d5aa7deb019a7c",
+    "word": "闪闪红星",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-2edc1cd801be48f8",
+    "word": "大决战",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "films-5c61cd94c9965a85",
+    "word": "开国大典",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-62bff30522730096",
+    "word": "建国大业",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-25048137492c3faa",
+    "word": "我和祖国",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-5d26466b16c752a9",
+    "word": "夺冠",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "films-02441556bded7b3f",
+    "word": "中国机长",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-e7c82ae5d400196a",
+    "word": "攀登者",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 3
+  },
+  {
+    "id": "films-5607fe085a36145c",
+    "word": "峰爆",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "films-6fedcd3151a06ce9",
+    "word": "送你一朵",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-028c3d1ec66d074b",
+    "word": "少年的你",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-a28e2ee5b90f775b",
+    "word": "七月安生",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-d0b4e022378f124d",
+    "word": "左耳",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "films-1747a84df014ecf5",
+    "word": "匆匆那年",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-fe35c9cac6306d04",
+    "word": "同桌的你",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-90e1b647ea9a26ae",
+    "word": "前任攻略",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-0fdf51a2dc7a545a",
+    "word": "夏洛烦恼",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-15d478128c7d75f6",
+    "word": "羞羞铁拳",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-8b6ca069b7978903",
+    "word": "保你平安",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 4
+  },
+  {
+    "id": "films-ed7ddec3ceecddd5",
+    "word": "热烈",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 1,
+    "len": 2
+  },
+  {
+    "id": "films-bc86efac99f3b39c",
+    "word": "大闹天宫记",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "films-caf6c34c19e84b80",
+    "word": "九色鹿",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "films-7bcc13332def1640",
+    "word": "雪孩子",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 3
+  },
+  {
+    "id": "films-8f96fa1ed37adfe7",
+    "word": "小蝌蚪找妈",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "films-23902d4194f24a1d",
+    "word": "三个和尚",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-6dae0ddfdfeca562",
+    "word": "天书奇谭",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-3735dd4f113429ea",
+    "word": "哪吒传奇",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-143f5d78afc61dd4",
+    "word": "舒克贝塔",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-4118c584bd8d5136",
+    "word": "大头儿子",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-04aaa48627ad896f",
+    "word": "海尔兄弟",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-609d23a0b0979a49",
+    "word": "虹猫蓝兔",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-210741e85ced488e",
+    "word": "神厨小福贵",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 5
+  },
+  {
+    "id": "films-9b0aaa57c0983d67",
+    "word": "中华小子",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-4072caec4ffd85e0",
+    "word": "围棋少年",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-6b9a169bd4fd068a",
+    "word": "果宝特攻",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-7a34234a9e852358",
+    "word": "超兽武装",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 2,
+    "len": 4
+  },
+  {
+    "id": "films-ee2e483d39e83eba",
+    "word": "霸王别姬传",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "films-bf4be43ec1111a24",
+    "word": "活着年代",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-d2ce6d23e76a1333",
+    "word": "阳光灿烂",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-419103d00e6a7437",
+    "word": "鬼子来了吧",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "films-e5e04e43c48040ed",
+    "word": "大红灯笼",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-08a66bed8213e30f",
+    "word": "红高粱",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "films-1aac12039ea520f6",
+    "word": "十面埋伏战",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "films-040685073df9669e",
+    "word": "满城尽带甲",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "films-a811571a7c6991e8",
+    "word": "金陵十三钗",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 5
+  },
+  {
+    "id": "films-c91350062e4e69e4",
+    "word": "芳华",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "films-763a63c034a054c9",
+    "word": "归来",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 2
+  },
+  {
+    "id": "films-dd00894689f3bf85",
+    "word": "老炮儿",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 3
+  },
+  {
+    "id": "films-be4608a79158366d",
+    "word": "百鸟朝凤",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 3,
+    "len": 4
+  },
+  {
+    "id": "films-5c3b3451481bc1b6",
+    "word": "奥本海默",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-2296325bc536db9f",
+    "word": "芭比娃娃",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-d9bccdc7c4d79ec6",
+    "word": "沙丘",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-8ae0a22e3c83260d",
+    "word": "瞬息全宇宙",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "films-8536ecc57e62e4c1",
+    "word": "银翼杀手二",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 5
+  },
+  {
+    "id": "films-a1917976c82cea65",
+    "word": "降临",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-4865e009264b4d59",
+    "word": "云图",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-bc90da66fd1bdec3",
+    "word": "穆赫兰道",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-5a926433b6a2af32",
+    "word": "记忆碎片",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-11371d27c936eb5f",
+    "word": "致命魔术",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-ed0df14c51c8955c",
+    "word": "禁闭岛",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "films-e1e0de2d7d955ac2",
+    "word": "搏击会",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 3
+  },
+  {
+    "id": "films-b787b108479cab13",
+    "word": "美国丽人",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
+  },
+  {
+    "id": "films-9218193d4f3157e0",
+    "word": "鸟人",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 2
+  },
+  {
+    "id": "films-e9057eaf568c2ec1",
+    "word": "荒野猎人",
+    "catId": "films",
+    "cat": "电影电视作品",
+    "level": 4,
+    "len": 4
   }
 ]
